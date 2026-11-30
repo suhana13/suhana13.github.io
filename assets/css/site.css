@@ -325,3 +325,23 @@ p { margin: 0 0 1em; }
   .project.flip .project-fig { order: 0; }
   .also ul, .recog { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ================= v7 ================= */
+.overview { padding: clamp(2.25rem, 5vw, 3.25rem) 0; border-bottom: 1px solid var(--rule); }
+.overview .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
+.overview h2 { font-size: 1.35rem; color: var(--cardinal); margin-bottom: 0.15rem; }
+.overview .where { color: var(--muted); font-size: 0.98rem; margin-bottom: 0.6rem; }
+.overview p { font-size: 1.05rem; }
+.overview a.go { font-weight: 600; font-size: 0.98rem; }
+
+.mine { font-size: 1.02rem; background: #f9f6ef; border-radius: 3px; padding: 0.7rem 0.9rem; margin: 0.8rem 0; }
+.mine b { color: var(--cardinal); font-weight: 600; }
+
+.stats { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; margin: 0.9rem 0 1.1rem; padding: 0; list-style: none; }
+.stats li { line-height: 1.2; }
+.stats strong { display: block; font-family: var(--serif); font-size: 1.9rem; color: var(--cardinal); font-weight: 600; }
+.stats span { font-size: 0.95rem; color: var(--grey); }
+
+.belief { font-family: var(--serif); font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem); line-height: 1.4; max-width: 34em; margin-bottom: 1rem; }
+
+@media (max-width: 900px) { .overview .grid3 { grid-template-columns: minmax(0, 1fr); } }
