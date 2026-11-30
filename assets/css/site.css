@@ -179,3 +179,56 @@ p { margin: 0 0 1em; }
   .talk-list li { grid-template-columns: minmax(0, 1fr); }
   .talk-list .td { grid-column: 1; grid-row: auto; }
 }
+
+/* ---------- Evidence band (directly under hero) ---------- */
+.proof { background: #f9f6ef; border-bottom: 1px solid var(--rule); }
+.proof ul {
+  list-style: none; margin: 0 auto; padding: 1.75rem var(--gutter);
+  max-width: var(--wrap);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 2rem;
+}
+.proof li { border-left: 3px solid var(--cardinal); padding-left: 0.9rem; }
+.proof strong { display: block; font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; color: var(--ink); margin-bottom: 0.2rem; }
+.proof span { display: block; font-size: 0.98rem; color: var(--grey); line-height: 1.45; }
+
+/* ---------- Flagship projects with large figures ---------- */
+.feature { padding: 1.5rem 0 0.5rem; }
+.feature h4 { font-family: var(--serif); font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.6rem); font-weight: 600; line-height: 1.3; margin: 0 0 0.3rem; }
+.feature h4 a { color: var(--ink); text-decoration: none; }
+.feature h4 a:hover { color: var(--cardinal); text-decoration: underline; }
+.feature figure { margin: 1.25rem 0 0.5rem; }
+.feature figure img { width: 100%; border: 1px solid var(--rule); background: var(--white); }
+.feature figcaption { font-size: 0.95rem; color: var(--muted); margin-top: 0.5rem; }
+.feature .body { max-width: 46em; }
+.feature .result { font-size: 1.1rem; margin: 0.6rem 0; }
+.feature .result strong { color: var(--cardinal); }
+
+.theme .pubs { margin-top: 1rem; }
+
+/* ---------- Praise and press ---------- */
+.praise { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.praise blockquote { margin: 0; padding: 0; }
+.praise blockquote p { font-family: var(--serif); font-size: clamp(1.4rem, 1.2rem + 0.9vw, 1.8rem); line-height: 1.35; color: var(--ink); margin-bottom: 0.75rem; }
+.praise blockquote p::before { content: "\201C"; color: var(--cardinal); }
+.praise blockquote p::after { content: "\201D"; color: var(--cardinal); }
+.praise cite { font-style: normal; color: var(--grey); font-size: 1rem; display: block; }
+.press { list-style: none; padding: 0; margin: 0; }
+.press li { padding: 0.65rem 0; border-top: 1px solid var(--rule); }
+.press li:first-child { border-top: 0; padding-top: 0; }
+.press .outlet { display: block; font-weight: 700; font-size: 0.95rem; color: var(--grey); }
+.press a { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); }
+.press a:hover { color: var(--cardinal); }
+
+/* ---------- Featured talk ---------- */
+.talk-feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+.talk-feature h3 { font-size: 1.35rem; margin-bottom: 0.5rem; }
+.talk-feature p { color: var(--grey); }
+
+@media (max-width: 900px) {
+  .proof ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .praise, .talk-feature { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .proof ul { grid-template-columns: minmax(0, 1fr); }
+}
+.feature figure { max-width: 56rem; }

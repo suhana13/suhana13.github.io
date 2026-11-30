@@ -39,11 +39,9 @@
         <div>
           <h1>Suhana Bedi</h1>
           <p class="role">PhD candidate in Biomedical Data Science, Stanford University</p>
-          <p class="bio">I work on medical AI safety. I build evaluations that test AI on real clinical work,
-          study where frontier models and agents break down, and develop safeguards that keep clinicians in the loop.
+          <p class="bio">I work on medical AI safety: testing AI on real clinical work, finding where frontier models
+          and agents fail, and building safeguards that catch those failures before they reach patients.
           I'm advised by Nigam Shah and Sanmi Koyejo.</p>
-          <p class="bio">My work has been published in <em>Nature Medicine</em> and <em>JAMA</em>, and my benchmarks are
-          used by Anthropic, Microsoft and El Camino Health.</p>
           <p class="market">I'm on the job market for research roles in medical AI safety and evaluation, starting in 2027.</p>
           <div class="hero-links">
             <a class="btn btn-white" href="mailto:suhana@stanford.edu">Email me</a>
@@ -55,29 +53,79 @@
       </div>
     </section>
 
+    <section class="proof" aria-label="Highlights">
+      <ul>
+        <li><strong>5 first-author papers in <em>Nature Medicine</em> and <em>JAMA</em> journals</strong>
+          <span>29 publications and 1,900+ citations in total.</span></li>
+        <li><strong><em>JAMA</em> Research of the Year</strong>
+          <span>For the most-cited review of how healthcare LLMs are evaluated.</span></li>
+        <li><strong>Benchmarks used by Anthropic and Microsoft</strong>
+          <span>Also used by El Camino Health to choose models for clinicians.</span></li>
+        <li><strong>Keynote in Paris, 2026</strong>
+          <span>Building Commons for Clinical LLMs, hosted by France&rsquo;s Health Data Hub.</span></li>
+      </ul>
+    </section>
+
     <section class="section" id="research">
       <div class="wrap">
         <h2>Research</h2>
-        <p class="intro">Medical AI is usually judged by how well it does on exam questions. My research asks the harder
-        question of whether it is safe to use in care, and it has three parts.</p>
+        <p class="intro">Medical AI is usually judged by how well it does on exam questions. My research asks whether
+        it is safe to use in care, in three parts.</p>
+
+        <div class="theme" id="failures">
+          <h3>Finding where models and agents fail</h3>
+          <article class="feature">
+            <div class="body">
+              <h4><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench: can AI agents handle the paperwork of health care?</a></h4>
+              <p class="venue">First author. NeurIPS 2026 GenAI4Health Workshop. <span class="note">Oral</span></p>
+              <p>I built realistic simulations of the software that hospital staff use every day: an EHR, two insurance payer portals and a fax system. Agents are given 135 real administrative tasks, such as prior authorizations, appeals and equipment orders, and are graded on every step.</p>
+              <p class="result">The best frontier agent completed only <strong>36%</strong> of tasks end to end. Anthropic used HealthAdminBench to evaluate Claude Fable 5 and Mythos 5.</p>
+              <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
+            </div>
+            <figure>
+              <img src="/images/research/healthadminbench-envs.jpg" alt="The four simulated environments in HealthAdminBench: an EHR, two payer portals and an eFax system." loading="lazy" />
+              <figcaption>The four simulated environments in HealthAdminBench: an EHR, two payer portals and an eFax system.</figcaption>
+            </figure>
+          </article>
+          <ul class="pubs">
+        <li class="pub no-fig">
+          <div>
+            <h4><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Fidelity of medical reasoning in large language models</a></h4>
+            <p class="authors"><strong>Suhana Bedi</strong>, Yixing Jiang, Philip Chung, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue"><em>JAMA Network Open</em>, 2025</p>
+            <p class="sum">Replacing the correct answer with &ldquo;none of the other answers&rdquo; drops six frontier models by 9 to 38 points.</p>
+            <p class="links"><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Paper</a></p>
+          </div>
+        </li>
+        <li class="pub no-fig">
+          <div>
+            <h4><a href="https://arxiv.org/abs/2506.06574">The optimization paradox in clinical AI multi-agent systems</a></h4>
+            <p class="authors"><strong>Suhana Bedi</strong>, Iddah Mlauzi, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue">KDD 2025 Workshop on Evaluation of Agentic and Generative AI. <span class="note">Oral</span></p>
+            <p class="sum">Improving each part of a clinical multi-agent system can make the whole system worse at diagnosis.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2506.06574">Paper</a></p>
+          </div>
+        </li>
+          </ul>
+        </div>
 
         <div class="theme" id="measure">
           <h3>Evaluating AI on real clinical work</h3>
-          <p>Benchmarks built with clinicians around the tasks they actually do.</p>
+          <article class="feature">
+            <div class="body">
+              <h4><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM: evaluating language models on the work clinicians actually do</a></h4>
+              <p class="venue">Co-first author. <em>Nature Medicine</em>, 2026. With Stanford CRFM, Stanford Health Care and Microsoft.</p>
+              <p>Exam scores say little about whether a model can write a discharge summary or answer a patient message. With 29 physicians, we defined 121 real clinical tasks and scored frontier models on them using an LLM jury that we validated against clinician ratings.</p>
+              <p class="result">Used by El Camino Health to choose models and by Microsoft&rsquo;s open-source evaluator. Now maintained as a community project by Pacific AI.</p>
+              <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://github.com/stanford-crfm/helm">Code</a> <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Stanford HAI story</a></p>
+            </div>
+            <figure>
+              <img src="/images/research/medhelm.png" alt="How MedHELM works: from a clinician-validated task taxonomy to benchmarks, model evaluation and a public leaderboard." loading="lazy" />
+              <figcaption>How MedHELM works: from a clinician-validated task taxonomy to benchmarks, model evaluation and a public leaderboard.</figcaption>
+            </figure>
+          </article>
           <ul class="pubs">
-        <li class="pub">
-          <div class="thumb"><img src="/images/research/medhelm.png" alt="Figure from MedHELM: holistic evaluation of large language models for medical tasks" loading="lazy" /></div>
-          <div>
-            <h4><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM: holistic evaluation of large language models for medical tasks</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>*, Hejie Cui*, Miguel Fuentes*, Alyssa Unell*, et al., Percy Liang, Michael A. Pfeffer, Nigam H. Shah</p>
-            <p class="venue"><em>Nature Medicine</em>, 2026</p>
-            <p class="sum">121 clinical tasks defined with 29 physicians, and an LLM jury validated against clinician ratings.</p>
-            <p class="adopted">Used for model selection at El Camino Health and in Microsoft&rsquo;s open-source evaluator; now maintained as a community project by Pacific AI.</p>
-            <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://github.com/stanford-crfm/helm">Code</a></p>
-          </div>
-        </li>
-        <li class="pub">
-          <div class="thumb"><img src="/images/research/jama-review.png" alt="Figure from Testing and evaluation of health care applications of large language models: a systematic review" loading="lazy" /></div>
+        <li class="pub no-fig">
           <div>
             <h4><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Testing and evaluation of health care applications of large language models: a systematic review</a></h4>
             <p class="authors"><strong>Suhana Bedi</strong>*, Yutong Liu*, Lucy Orr-Ewing*, et al., Michael A. Pfeffer, Nigam H. Shah</p>
@@ -89,56 +137,18 @@
           </ul>
         </div>
 
-        <div class="theme" id="failures">
-          <h3>Finding where models and agents fail</h3>
-          <p>Stress tests that show the gap between benchmark scores and reliable behavior.</p>
-          <ul class="pubs">
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench: evaluating computer-use agents on healthcare administration tasks</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>*, Ryan Welch*, Ethan Steinberg*, et al., Sanmi Koyejo, Nigam H. Shah</p>
-            <p class="venue">NeurIPS 2026 GenAI4Health Workshop. <span class="note">Oral</span></p>
-            <p class="sum">135 tasks in simulated EHR, payer-portal and fax systems, such as prior authorization and appeals. The best agent completes about a third.</p>
-            <p class="adopted">Used by Anthropic to evaluate Claude Fable 5 and Mythos 5.</p>
-            <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
-          </div>
-        </li>
-        <li class="pub">
-          <div class="thumb"><img src="/images/research/JNO.png" alt="Figure from Fidelity of medical reasoning in large language models" loading="lazy" /></div>
-          <div>
-            <h4><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Fidelity of medical reasoning in large language models</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>, Yixing Jiang, Philip Chung, Sanmi Koyejo, Nigam H. Shah</p>
-            <p class="venue"><em>JAMA Network Open</em>, 2025</p>
-            <p class="sum">When the correct answer is replaced with &ldquo;none of the other answers,&rdquo; accuracy of six frontier models drops by 9 to 38 points.</p>
-            <p class="links"><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Paper</a> <a href="https://github.com/som-shahlab/med-nota">Code</a></p>
-          </div>
-        </li>
-        <li class="pub">
-          <div class="thumb"><img src="/images/research/opt-paradox.png" alt="Figure from The optimization paradox in clinical AI multi-agent systems" loading="lazy" /></div>
-          <div>
-            <h4><a href="https://arxiv.org/abs/2506.06574">The optimization paradox in clinical AI multi-agent systems</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>, Iddah Mlauzi, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
-            <p class="venue">KDD 2025 Workshop on Evaluation of Agentic and Generative AI. <span class="note">Oral</span></p>
-            <p class="sum">Making each component of a clinical multi-agent system better can make the whole system worse at diagnosis.</p>
-            <p class="links"><a href="https://arxiv.org/abs/2506.06574">Paper</a> <a href="https://github.com/som-shahlab/opt-paradox">Code</a></p>
-          </div>
-        </li>
-          </ul>
-        </div>
-
         <div class="theme" id="safeguards">
           <h3>Building safeguards</h3>
-          <p>Methods that catch errors before they reach clinicians and patients.</p>
+          <article class="feature">
+            <div class="body">
+              <h4><a href="https://arxiv.org/abs/2606.08969">CARE: a safety layer that tells clinicians which parts of an AI summary to check</a></h4>
+              <p class="venue">ML4H 2026, and NeurIPS 2026 GenAI4Health Workshop.</p>
+              <p>AI-written medical summaries can include statements the record doesn&rsquo;t support. CARE uses conformal prediction to flag those statements for review, with a statistical guarantee on how many unsupported statements slip through.</p>
+              <p class="result">Cuts clinician review flags by up to <strong>5&times;</strong> while meeting preset safety thresholds.</p>
+              <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
+            </div>
+          </article>
           <ul class="pubs">
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://arxiv.org/abs/2606.08969">CARE: a conformal safety layer for medical summarization</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>, Bridget Lin, Anson Y. Zhou, Chloe O. Stanwyck, Jenelle A. Jindal, Sanmi Koyejo, David Stutz, Nigam H. Shah</p>
-            <p class="venue">ML4H 2026</p>
-            <p class="sum">Flags unsupported statements in AI-written medical summaries for clinician review, cutting review flags by up to 5&times; while meeting preset safety thresholds.</p>
-            <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
-          </div>
-        </li>
         <li class="pub no-fig">
           <div>
             <h4><a href="https://openreview.net/forum?id=GwwXVqgPqo">VeriFact-Chart: EHR-grounded verification of AI-generated clinical summaries at production scale</a></h4>
@@ -151,7 +161,47 @@
           </ul>
         </div>
 
-        <p class="more"><a href="/research/">See all publications</a></p>
+        <p class="more"><a href="/research/">See all 29 publications</a></p>
+      </div>
+    </section>
+
+    <section class="section" id="press">
+      <div class="wrap">
+        <h2>In the news</h2>
+        <div class="praise">
+          <blockquote>
+            <p>It&rsquo;s not enough for language models to ace medical licensing exams.</p>
+            <cite>Eric Horvitz, Chief Scientific Officer at Microsoft, sharing MedHELM</cite>
+          </blockquote>
+          <ul class="press">
+            <li><span class="outlet">Stanford HAI, Oct 2026</span>
+              <a href="https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do">Measuring what medical AI can actually do</a></li>
+            <li><span class="outlet">Stanford Medicine, Jan 2026</span>
+              <a href="https://medicine.stanford.edu/news/stories/2026/01/clinical-ai-has-boomed.html">Clinical AI has boomed. A new Stanford-Harvard report shows what holds up in practice</a></li>
+            <li><span class="outlet">Stanford HAI, Feb 2025</span>
+              <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Holistic evaluation of large language models for medical applications</a></li>
+            <li><span class="outlet">News-Medical, Oct 2024</span>
+              <a href="https://www.news-medical.net/news/20241018/Study-finds-health-care-evaluations-of-large-language-models-lacking-in-real-patient-data-and-bias-assessment.aspx">Health care evaluations of large language models lack real patient data</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="talk">
+      <div class="wrap">
+        <h2>Talks</h2>
+        <div class="talk-feature">
+          <div class="video">
+            <iframe src="https://www.youtube-nocookie.com/embed/EH3SNJo1I1o" title="MedHELM talk at the Stanford Computational Medicine Research Colloquium" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          </div>
+          <div>
+            <h3>Holistic evaluation of LLMs for medical tasks</h3>
+            <p>Stanford Computational Medicine Research Colloquium, March 2026.</p>
+            <p>Recent invited talks include a keynote at Building Commons for Clinical LLMs in Paris, a spotlight at SAIL,
+            and talks at Google Health, Hippocratic AI, Abridge, MIT and UC Berkeley&ndash;UCSF.</p>
+            <p class="links"><a href="/talks/">All talks</a></p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -161,12 +211,9 @@
         <ul class="news">
           <li><time>Fall 2026</time><span>HealthAdminBench accepted as an oral at the NeurIPS GenAI4Health Workshop.</span></li>
           <li><time>Fall 2026</time><span>CARE and ClinicalSense accepted at ML4H 2026.</span></li>
-          <li><time>Oct 2026</time><span>Gave a keynote in Paris at Building Commons for Clinical LLMs, hosted by France&rsquo;s Health Data Hub.</span></li>
+          <li><time>Oct 2026</time><span>Gave a keynote in Paris at Building Commons for Clinical LLMs.</span></li>
           <li><time>Jun 2026</time><span>Started a research internship with the Health AI (AMIE) team at Google Research.</span></li>
-          <li><time>May 2026</time><span>Spotlight talk at SAIL on MedHELM and ChatEHR.</span></li>
-          <li><time>Mar 2026</time><span>Spoke at the Stanford Computational Medicine Colloquium (<a href="/talks/">video</a>).</span></li>
           <li><time>Jan 2026</time><span>MedHELM published in <em>Nature Medicine</em>.</span></li>
-          <li><time>2025</time><span>Our <em>JAMA</em> review named <em>JAMA</em> Research of the Year.</span></li>
         </ul>
       </div>
     </section>
@@ -191,10 +238,10 @@
             <h3>Honors</h3>
             <ul class="entries">
               <li><span class="t"><em>JAMA</em> Research of the Year</span> <span class="d">2025</span></li>
-              <li><span class="t">Keynote</span>, Building Commons for Clinical LLMs, Paris <span class="d">2026</span></li>
-              <li><span class="t">Spotlight speaker</span>, SAIL <span class="d">2026</span></li>
+              <li><span class="t"><em>JAMA</em> Editor&rsquo;s Choice</span> <span class="d">2024</span></li>
               <li><span class="t">Oral presentations</span> at NeurIPS GenAI4Health, KDD and PSB <span class="d">2025&ndash;26</span></li>
               <li><span class="t">William R. Hewlett Fellowship</span>, Stanford <span class="d">2023&ndash;27</span></li>
+              <li><span class="t">Commencement speaker</span>, UT Dallas <span class="d">2023</span></li>
               <li><span class="t">B.S. Data Science</span>, summa cum laude, UT Dallas <span class="d">2023</span></li>
             </ul>
           </div>
