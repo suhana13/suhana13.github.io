@@ -519,3 +519,9 @@ html { scroll-padding-top: 4.5rem; scroll-behavior: smooth; }
   .ranges .row, .ranges .axis { grid-template-columns: 7rem 1fr; }
   .gap2 .row { grid-template-columns: 6.5rem 1fr 2.6rem; }
 }
+
+/* v9 trims */
+.also .compact-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.talks-line { font-size: 1rem; opacity: 0.92; }
+.talks-line a { color: #fff; font-weight: 600; }
+@media (max-width: 900px) { .also .compact-list { grid-template-columns: minmax(0, 1fr); } }
