@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <title>Research | Suhana Bedi</title>
+  <meta name="description" content="Publications by Suhana Bedi (Stanford): MedHELM (Nature Medicine), HealthAdminBench, CARE, ClinicalSense, and the JAMA systematic review of healthcare LLM evaluation." />
+  <meta property="og:title" content="Research | Suhana Bedi" />
+  <meta property="og:description" content="Benchmarks and safeguards for safe deployment of AI in medicine." />
+  <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
+  <meta property="og:url" content="https://suhana13.github.io/research/" />
   <!-- Bootstrap CSS -->
   <link
     rel="stylesheet"
@@ -19,7 +24,7 @@
   />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <style>
     :root {
       --stanford-red: #8C1515;
@@ -113,6 +118,37 @@
       color: var(--stanford-red);
     }
 
+    .research-img {
+      max-height: 260px;
+    }
+    .badge-award {
+      background-color: var(--stanford-red);
+      color: #fff;
+      font-weight: 600;
+      font-size: 0.75rem;
+      margin-right: 0.3rem;
+    }
+    .impact {
+      border-left: 3px solid var(--stanford-red);
+      padding-left: 0.7rem;
+      color: #444;
+    }
+    .venue {
+      font-weight: 600;
+      color: #444;
+    }
+    .pub-list li {
+      margin-bottom: 0.9rem;
+    }
+    .pub-list .pub-title {
+      font-weight: 600;
+    }
+    h2.section-heading {
+      color: var(--stanford-red);
+      font-weight: 600;
+      font-size: 1.6rem;
+      margin: 2.5rem 0 1.5rem;
+    }
     .lead {
       font-size: 1.2rem;
       line-height: 1.6;
@@ -141,7 +177,8 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
           <li class="nav-item"><a class="nav-link active" href="/research/">Research</a></li>
-          <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="/talks/">Talks</a></li>
+          <li class="nav-item"><a class="nav-link" href="/assets/cv/cv.pdf" target="_blank">CV</a></li>
         </ul>
       </div>
     </div>
@@ -150,162 +187,238 @@
   <!-- Page Header -->
   <header class="container mt-5">
     <h1>Research</h1>
-    <p class="lead mb-4">You can find some of my research papers below!</p>
+    <p class="lead mb-3">I study the gap between strong benchmark performance and reliable, safe clinical use.
+    My work spans benchmark and agent-environment design (MedHELM, HealthAdminBench), robustness and reasoning fidelity of frontier models,
+    uncertainty-aware safety layers for clinical text (CARE), and multimodal clinical evaluation.</p>
+    <p class="mb-4">29 publications &middot; 1,900+ citations &middot;
+      <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank">Google Scholar</a> &middot;
+      <a href="https://orcid.org/0000-0002-4502-4191" target="_blank">ORCID</a> &middot;
+      <span class="text-muted">* equal contribution</span></p>
   </header>
 
   <!-- Main Content -->
   <main class="container my-5">
-
-        <!-- JAMA Network Open NOTA Paper -->
-        <div class="card mb-4">
-          <div class="card-body">
-              <img src="/images/research/JNO.png" alt="Fidelity of Medical Reasoning in Large Language Models" class="research-img mb-4">
-              <h2 class="card-title">Fidelity of Medical Reasoning in Large Language Models</h2>
-              <p class="collaborators"><strong>Suhana Bedi</strong>*, Iddah Mlauzi*, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
-              <p class="text-muted">JAMA Network Open (2025)</p>
-              <div class="mt-3">
-                  <a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-                  <a href="https://github.com/som-shahlab/med-nota" target="_blank" class="btn btn-outline-primary me-2"><i class="fab fa-github"></i> GitHub</a>
-              </div>
-          </div>
+    <h2 class="section-heading">Selected Publications</h2>
+    <div class="card">
+      <div class="card-body p-4">
+            <h3 class="card-title">HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>*, Ryan Welch*, Ethan Steinberg*, Michael Wornow, Taeil Matthew Kim, et al., Michael A. Pfeffer, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue mb-2">NeurIPS 2026 GenAI4Health Workshop &middot; ICLR 2026 AIWILD Workshop <span class="badge badge-award">Oral</span></p>
+            <p>Four realistic GUI environments (an EHR, two payer portals and a fax system) and 135 expert-defined tasks, including prior authorization, appeals and denials, and DME orders. The best frontier agent completes only about a third of tasks end to end.</p>
+            <p class="impact">Used by Anthropic to evaluate Claude Fable 5 and Mythos 5.</p>
+            <div>
+              <a href="https://arxiv.org/abs/2604.09937" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://som-shahlab.github.io/health-admin-bench-website/" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-globe"></i> Website</a>
+              <a href="https://github.com/som-shahlab/health-admin-bench" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+            </div>
       </div>
-        <!-- Optimization Paradox Paper -->
-        <div class="card mb-4">
-            <div class="card-body">
-                <img src="/images/research/opt-paradox.png" alt="Optimization Paradox in Clinical AI Multi-Agent Systems" class="research-img mb-4">
-                <h2 class="card-title">The Optimization Paradox in Clinical AI Multi-Agent Systems</h2>
-                <p class="collaborators"><strong>Suhana Bedi</strong>*, Iddah Mlauzi, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
-                <p class="text-muted">KDD 2025 (Oral Presentation)</p>
-                <div class="mt-3">
-                    <a href="https://arxiv.org/abs/2506.06574" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-                    <a href="https://github.com/som-shahlab/opt-paradox" target="_blank" class="btn btn-outline-primary me-2"><i class="fab fa-github"></i> GitHub</a>
-                </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/medhelm.png" alt="Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>*, Hejie Cui*, Miguel Fuentes*, Alyssa Unell*, Michael Wornow, et al., Eric Horvitz, Percy Liang, Michael A. Pfeffer, Nigam H. Shah</p>
+            <p class="venue mb-2"><em>Nature Medicine</em>, 2026 </p>
+            <p>A clinician-validated taxonomy of 121 real-world medical tasks across 5 categories, developed with 29 physicians, and a holistic benchmark scoring frontier models with an LLM jury validated against clinician ratings.</p>
+            <p class="impact">Informs model selection at El Camino Health; integrated into Microsoft&rsquo;s open-source evaluator; now a community project stewarded by Pacific AI.</p>
+            <div>
+              <a href="https://www.nature.com/articles/s41591-025-04151-2" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://crfm.stanford.edu/helm/medhelm/latest/" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-chart-bar"></i> Leaderboard</a>
+              <a href="https://github.com/stanford-crfm/helm" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-newspaper"></i> Stanford HAI</a>
             </div>
-        </div>
-
-        <!-- MedHELM Paper -->
-        <div class="card mb-4">
-            <div class="card-body">
-                <img src="/images/research/medhelm.png" alt="MedHELM Evaluation Results" class="research-img mb-4">
-                <h2 class="card-title">MedHELM: Holistic Evaluation of Large Language Models for Medical Tasks</h2>
-                <p class="collaborators"><strong>Suhana Bedi</strong>*, Hejie Cui*, Miguel Fuentes*, Alyssa Unell*, Michael Wornow et al.</p>
-                <p class="text-muted">Under review (2025)</p>
-                <div class="mt-3">
-                    <a href="https://medhelm.stanford.edu" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-globe"></i> Website</a>
-                                         <a href="https://crfm-helm.readthedocs.io/en/latest/medhelm/" target="_blank" class="btn btn-outline-primary me-2"><i class="fab fa-github"></i> GitHub</a>
-                     <a href="https://www.arxiv.org/abs/2505.23802" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-                     <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications" target="_blank" class="btn btn-outline-primary"><i class="fas fa-file-alt"></i> Blog</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Measurement Paper -->
-        <div class="card mb-4">
-          <div class="card-body">
-              <img src="/images/research/measurement.png" alt="Measurement" class="research-img mb-4">
-              <h2 class="card-title">Measurement to Meaning: A Validity-Centered Framework for AI Evaluation</h2>
-              <p class="collaborators">Olawale Salaudeen*, Anka Reuel*, Ahmed Ahmed, <strong>Suhana Bedi</strong>, et al.</p>
-              <p class="text-muted">Under review (2025)</p>
-              <div class="mt-3">
-                   <a href="https://arxiv.org/abs/2505.10573" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-              </div>
           </div>
-      </div>
-
-      <!-- Distillation Paper -->
-      <div class="card mb-4">
-        <div class="card-body">
-            <img src="/images/research/distillation.png" alt="Distillation" class="research-img mb-4">
-            <h2 class="card-title">Distilling Large Language Models for Efficient Clinical Information Extraction</h2>
-            <p class="collaborators">Karthik S. Vedula, Annika Gupta, Akshay Swaminathan, Ivan Lopez, <strong>Suhana Bedi</strong>, Nigam H. Shah.</p>
-            <p class="text-muted">Under review (2025)</p>
-            <div class="mt-3">
-                 <a href="https://arxiv.org/abs/2501.00031" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
         </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/jama-review.png" alt="Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">Testing and Evaluation of Health Care Applications of Large Language Models: A Systematic Review</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>*, Yutong Liu*, Lucy Orr-Ewing*, Dev Dash, Sanmi Koyejo, et al., Michael A. Pfeffer, Nigam H. Shah</p>
+            <p class="venue mb-2"><em>JAMA</em>, 2025 <span class="badge badge-award">JAMA Research of the Year</span><span class="badge badge-award">Editor's Choice</span></p>
+            <p>A review of 519 studies of LLMs in health care, finding that only 5% evaluated models on real patient data and that few assessed fairness, bias or calibration.</p>
+            <p class="impact">The most-cited review of healthcare LLM evaluation (~950 citations).</p>
+            <div>
+              <a href="https://jamanetwork.com/journals/jama/fullarticle/2825147" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+            <h3 class="card-title">CARE: A Conformal Safety Layer for Medical Summarization</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Bridget Lin, Anson Y. Zhou, Chloe O. Stanwyck, Jenelle A. Jindal, Sanmi Koyejo, David Stutz, Nigam H. Shah</p>
+            <p class="venue mb-2">ML4H 2026 (Proceedings) &middot; NeurIPS 2026 GenAI4Health Workshop </p>
+            <p>A conformal safety layer that flags unsupported content in AI-generated medical summaries for clinician review, with statistical guarantees on missed errors.</p>
+            <p class="impact">Cuts clinician review flags by up to 5&times; while meeting preset safety thresholds.</p>
+            <div>
+              <a href="https://arxiv.org/abs/2606.08969" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+            <h3 class="card-title">ClinicalSense: Building Visually Grounded Benchmarks for Clinical Video Perception</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Jihyeon Lee, Ernest Lim, Bijal Rajput, Ethan Goh, et al., Mike Schaekermann, Anil Palepu (Google Research)</p>
+            <p class="venue mb-2">ML4H 2026 (Findings) </p>
+            <p>A fully automated pipeline that generates benchmarks testing whether AI models recognize clinically relevant audio and visual cues in telehealth consultations, using audio-masked observation, atomic-claim verification and text-shortcut filters.</p>
+            <p class="impact">90% item precision on human review of 469 videos.</p>
+            <div>
+              <a href="https://openreview.net/forum?id=QwOFf0Lv3U" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/JNO.png" alt="Fidelity of Medical Reasoning in Large Language Models" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">Fidelity of Medical Reasoning in Large Language Models</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Yixing Jiang, Philip Chung, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue mb-2"><em>JAMA Network Open</em>, 2025 </p>
+            <p>Replacing MedQA&rsquo;s correct answer with &ldquo;None of the other answers&rdquo; drops the accuracy of six frontier LLMs by 9&ndash;38 percentage points, exposing pattern matching rather than robust reasoning.</p>
+            <div>
+              <a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://github.com/som-shahlab/med-nota" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/opt-paradox.png" alt="The Optimization Paradox in Clinical AI Multi-Agent Systems" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">The Optimization Paradox in Clinical AI Multi-Agent Systems</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Iddah Mlauzi, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue mb-2">KDD 2025 Workshop on Evaluation and Trustworthiness of Agentic and Generative AI <span class="badge badge-award">Oral</span></p>
+            <p>Optimizing the individual components of a clinical multi-agent system can make end-to-end diagnostic performance worse, so these systems need system-level validation.</p>
+            <div>
+              <a href="https://arxiv.org/abs/2506.06574" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://github.com/som-shahlab/opt-paradox" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/context-clues.png" alt="Context Clues: Evaluating Long Context Models for Clinical Prediction Tasks on EHR Data" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">Context Clues: Evaluating Long Context Models for Clinical Prediction Tasks on EHR Data</h3>
+            <p class="collaborators mb-1">Michael Wornow*, <strong>Suhana Bedi</strong>*, Miguel Fuentes, Ethan Steinberg, Jason Fries, Christopher R&eacute;, Sanmi Koyejo, Nigam H. Shah</p>
+            <p class="venue mb-2">ICLR 2025 </p>
+            <p>The first systematic study of long-context architectures (Mamba, Llama, Hyena) for EHR foundation models, identifying the properties of EHR data that make long-context modeling hard.</p>
+            <div>
+              <a href="https://openreview.net/forum?id=zg3ec1TdAP" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://github.com/som-shahlab/hf_ehr" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+              <a href="https://huggingface.co/StanfordShahLab/gpt-base-512-clmbr" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-cube"></i> HuggingFace</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/quest.png" alt="QUEST-AI: A System for Question Generation, Verification, and Refinement using AI for USMLE-Style Exams" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">QUEST-AI: A System for Question Generation, Verification, and Refinement using AI for USMLE-Style Exams</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>*, Scott L. Fleming*, Chia-Chun Chiang, Keith Morse, Aswathi Kumar, et al., Nigam H. Shah</p>
+            <p class="venue mb-2">Pacific Symposium on Biocomputing (PSB), 2025 <span class="badge badge-award">Oral</span></p>
+            <p>An LLM pipeline that generates, verifies and refines USMLE-style exam questions.</p>
+            <div>
+              <a href="https://doi.org/10.1142/9789819807024_0005" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+            <h3 class="card-title">How to Interpret &ldquo;Zero-Shot&rdquo; Results from Generative EHR Models</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Jason A. Fries, Nigam H. Shah</p>
+            <p class="venue mb-2"><em>Nature Medicine</em> (Comment), 2026 </p>
+            <p>Guidance on what &ldquo;zero-shot&rdquo; claims for generative EHR foundation models do and do not show.</p>
+            <div>
+              <a href="https://www.nature.com/articles/s41591-025-04094-8" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/nmed-comm.png" alt="Evaluating the Clinical Benefits of LLMs" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">Evaluating the Clinical Benefits of LLMs</h3>
+            <p class="collaborators mb-1"><strong>Suhana Bedi</strong>, Sneha S. Jain, Nigam H. Shah</p>
+            <p class="venue mb-2"><em>Nature Medicine</em>, 2024 </p>
+            <p>Why LLM evaluation in medicine must move from benchmark accuracy to measured clinical benefit.</p>
+            <div>
+              <a href="https://www.nature.com/articles/s41591-024-03181-6" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body p-4">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-4"><img src="/images/research/meds.png" alt="meds_reader: A Fast and Efficient EHR Processing Library" class="research-img" loading="lazy"></div>
+          <div class="col-md-8">
+            <h3 class="card-title">meds_reader: A Fast and Efficient EHR Processing Library</h3>
+            <p class="collaborators mb-1">Ethan Steinberg*, Michael Wornow*, <strong>Suhana Bedi</strong>*, Jason A. Fries, Matthew B. A. McDermott, Nigam H. Shah</p>
+            <p class="venue mb-2">ML4H 2024 (Findings) </p>
+            <p>A high-performance Python library for processing EHR data in the MEDS format.</p>
+            <div>
+              <a href="https://arxiv.org/abs/2409.09095" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="https://github.com/som-shahlab/meds_reader" target="_blank" class="btn btn-outline-primary btn-sm me-2 mb-2"><i class="fab fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
 
-        <!-- Context Clues Paper -->
-        <div class="card mb-4">
-            <div class="card-body">
-                <img src="/images/research/context-clues.png" alt="Context Clues Framework" class="research-img mb-4">
-                <h2 class="card-title">Context Clues: Evaluating Long Context Models for Clinical Prediction Tasks on EHRs</h2>
-                <p class="collaborators">Michael Wornow*, <strong>Suhana Bedi</strong>*, Miguel Fuentes, Ethan Steinberg, Jason Fries, Christopher Ré, Sanmi Koyejo, Nigam H. Shah</p>
-                <p class="text-muted">ICLR (2025)</p>
-                <div class="mt-3">
-                    <a href="https://github.com/som-shahlab/hf_ehr" target="_blank" class="btn btn-outline-primary me-2"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://huggingface.co/StanfordShahLab/gpt-base-512-clmbr" target="_blank" class="btn btn-outline-primary"><i class="fas fa-brain"></i> HuggingFace</a>
-                    <a href="https://arxiv.org/abs/2412.16178" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-                </div>
-            </div>
-        </div>
-
-          <!-- quest-ai -->
-      <div class="card mb-4">
-        <div class="card-body">
-            <img src="/images/research/quest.png" alt="quest" class="research-img mb-4">
-            <h2 class="card-title">QUEST-AI: A System for Question Generation, Verification, and Refinement using AI for USMLE-Style Exams</h2>
-            <p class="collaborators"><strong>Suhana Bedi*</strong>, Scott Fleming*, et al.</p>
-            <p class="text-muted">Pacific Symposium on Biocomputing (PSB), 2025</p>
-            <div class="mt-3">
-              <a href="https://www.worldscientific.com/doi/abs/10.1142/9789819807024_0005" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-        </div>
-
-        <!-- zipfit Paper -->
-        <div class="card mb-4">
-            <div class="card-body">
-                <img src="/images/research/zipfit.png" alt="zipfit" class="research-img mb-4">
-                <h2 class="card-title">ZIP-FIT: Embedding-Free Data Selection via Compression-Based Alignment</h2>
-                <p class="collaborators">Elyas Obbad*, Iddah Mlauzi, Brando Miranda, Rylan Schaeffer, Kamal Obbad, <strong>Suhana Bedi</strong>, Sanmi Koyejo</p>
-                <p class="text-muted">Under Review</p>
-                <div class="mt-3">
-                  <a href="https://arxiv.org/abs/2410.18194" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-                </div>
-            </div>
-        </div>
-
-<!-- jama review -->
-        <div class="card mb-4">
-          <div class="card-body">
-              <img src="/images/research/jama-review.png" alt="jama-review" class="research-img mb-4">
-              <h2 class="card-title">Testing and evaluation of health care applications of large language models: a systematic review</h2>
-              <p class="collaborators"><strong>Suhana Bedi*</strong>, Yutong Liu*, Lucy Orr-Ewing*, et al.</p>
-              <p class="text-muted">JAMA 2024</p>
-              <div class="mt-3">
-                <a href="https://jamanetwork.com/journals/jama/fullarticle/2825147" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-              </div>
-          </div>
+    <h2 class="section-heading">Open-Source Software &amp; Benchmarks</h2>
+    <div class="card">
+      <div class="card-body p-4">
+        <ul class="mb-0">
+          <li class="mb-2"><strong>MedHELM</strong>, part of Stanford CRFM&rsquo;s <a href="https://github.com/stanford-crfm/helm" target="_blank">HELM</a> framework, with a <a href="https://crfm.stanford.edu/helm/medhelm/latest/" target="_blank">public leaderboard</a> and Python package. Now a community project stewarded by Pacific AI.</li>
+          <li class="mb-2"><strong><a href="https://github.com/som-shahlab/health-admin-bench" target="_blank">HealthAdminBench</a></strong>: simulated EHR, payer-portal and fax environments for evaluating computer-use agents.</li>
+          <li class="mb-2"><strong><a href="https://github.com/som-shahlab/meds_reader" target="_blank">meds_reader</a></strong>: a fast EHR processing library used across multiple research groups.</li>
+          <li><strong><a href="https://github.com/som-shahlab/hf_ehr" target="_blank">hf_ehr</a></strong>: a codebase for training EHR foundation models.</li>
+        </ul>
       </div>
-
-      <!-- meds -->
-      <div class="card mb-4">
-        <div class="card-body">
-            <img src="/images/research/meds.png" alt="jama-review" class="research-img mb-4">
-            <h2 class="card-title">meds_reader: A fast and efficient EHR processing library</h2>
-            <p class="collaborators">Ethan Steinberg*, Michael Wornow*, <strong>Suhana Bedi*</strong>, Jason Alan Fries, Matthew B. A. McDermott, Nigam H. Shah</p>
-            <p class="text-muted">ML4H 2024</p>
-            <div class="mt-3">
-              <a href="https://arxiv.org/abs/2409.09095" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-        </div>
-
-
-        <!-- nmed-comm -->
-      <div class="card mb-4">
-        <div class="card-body">
-            <img src="/images/research/nmed-comm.png" alt="nmed-comm" class="research-img mb-4">
-            <h2 class="card-title">Evaluating the clinical benefits of LLMs</h2>
-            <p class="collaborators"><strong>Suhana Bedi*</strong>, Sneha Jain, Nigam H. Shah</p>
-            <p class="text-muted">Nature Medicine, News & Views (2024)</p>
-            <div class="mt-3">
-              <a href="https://www.nature.com/articles/s41591-024-03181-6" target="_blank" class="btn btn-outline-primary me-2"><i class="fas fa-file-pdf"></i> Paper</a>
-            </div>
-        </div>
     </div>
 
-      </p>
-    </section>
+    <h2 class="section-heading">Other Publications</h2>
+    <ul class="pub-list">
+        <li><a class="pub-title" href="https://openreview.net/forum?id=dKRAo0a9Gm" target="_blank">AbdCTBench: Learning Clinical Biomarker Representations from Abdominal Surface Geometry</a><br><span class="collaborators">M. A. Chaudhry, <strong>S. Bedi</strong>, P. L. Lagari, B. T. Layden, W. Galanter, A. Pyrros, S. Koyejo</span><br><em>ICLR 2026</em></li>
+        <li><a class="pub-title" href="https://openreview.net/forum?id=GwwXVqgPqo" target="_blank">VeriFact-Chart: EHR-Grounded Verification of AI-Generated Clinical Summaries at Production Scale</a><br><span class="collaborators">F. Grolleau, T. Keyes, B. Lin, B. Li, et al., <strong>S. Bedi</strong>, et al., S. S. Jain</span><br><em>ML4H 2026 (Findings)</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2608.09861" target="_blank">Towards Expert-Level Medical AI for Real-Time Video Consultations</a><br><span class="collaborators">M. Nagda, J. Lee, M. Thompson, et al., <strong>S. Bedi</strong>, et al., M. Schaekermann, A. Palepu</span><br><em>arXiv, 2026 (Google Research)</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2605.15000" target="_blank">Quantifying and Mitigating Premature Closure in Frontier LLMs</a><br><span class="collaborators">R. Handler, <strong>S. Bedi</strong>, N. H. Shah</span><br><em>arXiv, 2026</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2602.00074" target="_blank">Adoption and Use of LLMs at an Academic Medical Center</a><br><span class="collaborators">N. H. Shah, N. Ambers, A. Pandya, et al., <strong>S. Bedi</strong>, et al., M. A. Pfeffer</span><br><em>arXiv, 2026</em></li>
+        <li><a class="pub-title" href="https://openreview.net/forum?id=PfjLpuLJi0" target="_blank">Prompt Optimization Improves Robustness of Language Model Benchmarks for Medical Tasks</a><br><span class="collaborators">A. Aali, M. A. Mohsin, V. Bikia, A. Singhvi, <strong>S. Bedi</strong>, et al., A. S. Chaudhari</span><br><em>ML4H 2025</em></li>
+        <li><a class="pub-title" href="https://openreview.net/forum?id=ywFxZhMnuB" target="_blank">Pretraining Patient Foundation Models on Multimodal Patient Journeys</a><br><span class="collaborators">D. P. Jeong, <strong>S. Bedi</strong>, C. Wong, S. Zhang, et al., T. Naumann, H. Poon (Microsoft Research)</span><br><em>NeurIPS 2025 Workshop on Learning from Time Series for Health</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2505.10573" target="_blank">Measurement to Meaning: A Validity-Centered Framework for AI Evaluation</a><br><span class="collaborators">O. Salaudeen*, A. Reuel*, A. Ahmed, <strong>S. Bedi</strong>, Z. Robertson, S. Sundar, B. Domingue, A. Wang, S. Koyejo</span><br><em>NeurIPS 2025 LLM Evaluation Workshop</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2410.18194" target="_blank">ZIP-FIT: Embedding-Free Data Selection via Compression-Based Alignment</a><br><span class="collaborators">E. Obbad*, I. Mlauzi, B. Miranda, R. Schaeffer, K. Obbad, <strong>S. Bedi</strong>, S. Koyejo</span><br><em>ICML 2025 Workshop on Data Curation</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2511.20836" target="_blank">Structured Prompts Improve Evaluation of Language Models</a><br><span class="collaborators">A. Aali, M. A. Mohsin, V. Bikia, et al., <strong>S. Bedi</strong>, et al., N. H. Shah, A. S. Chaudhari</span><br><em>arXiv, 2025</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2505.11462" target="_blank">Disentangling Reasoning and Knowledge in Medical Large Language Models</a><br><span class="collaborators">R. Thapa, Q. Wu, K. Wu, et al., <strong>S. Bedi</strong>, et al., J. Zou</span><br><em>arXiv, 2025</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2510.15217" target="_blank">Reflections from Research Roundtables at the Conference on Health, Inference, and Learning (CHIL) 2025</a><br><span class="collaborators">E. Alsentzer, M. Charpignon, et al., <strong>S. Bedi</strong>, et al., K. A. Thakoor</span><br><em>arXiv, 2025</em></li>
+        <li><a class="pub-title" href="https://arxiv.org/abs/2501.00031" target="_blank">Distilling Large Language Models for Efficient Clinical Information Extraction</a><br><span class="collaborators">K. S. Vedula*, A. Gupta*, A. Swaminathan*, I. Lopez, <strong>S. Bedi</strong>, N. H. Shah</span><br><em>arXiv, 2024</em></li>
+        <li><a class="pub-title" href="https://openreview.net/forum?id=sm9Udj2c6u" target="_blank">Feasibility of Automatically Detecting Practice of Race-Based Medicine by Large Language Models</a><br><span class="collaborators">A. Swaminathan*, S. Salvi, P. Chung, A. Callahan, <strong>S. Bedi</strong>, et al., N. H. Shah, D. Dash</span><br><em>AAAI Spring Symposium on Clinical Foundation Models, 2024</em></li>
+        <li><a class="pub-title" href="https://doi.org/10.1101/2023.03.10.532127" target="_blank">Spatial Transcriptomics Arena (STAr): An Integrated Platform for Spatial Transcriptomics Methodology Research</a><br><span class="collaborators">X. Jiang*, D. Luo, E. Fern&aacute;ndez, et al., <strong>S. Bedi</strong>, et al., Y. Xie</span><br><em>bioRxiv, 2023</em></li>
+        <li><a class="pub-title" href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0261103" target="_blank">Similarities between Bacterial GAD and Human GAD65: Implications in Gut-Mediated Autoimmune Type 1 Diabetes</a><br><span class="collaborators"><strong>S. Bedi</strong>*, T. M. Richardson*, B. Jia*, H. Saab, F. S. L. Brinkman, M. Westley</span><br><em><em>PLOS ONE</em>, 2022</em></li>
+    </ul>
+    <p>Full list on <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank">Google Scholar</a>.</p>
   </main>
 
   <!-- Footer -->
@@ -313,14 +426,15 @@
     <div class="container">
       <div class="row">
         <div class="col-md-6 text-center text-md-start">
-          <p>&copy; 2025 Suhana Bedi. All rights reserved.</p>
+          <p>&copy; 2026 Suhana Bedi. All rights reserved.</p>
         </div>
         <div class="col-md-6 text-center text-md-end">
           <div class="social-icons">
-            <a href="https://github.com/suhana13" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
-            <a href="mailto:your.email@stanford.edu"><i class="fas fa-envelope"></i></a>
+            <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank" title="Google Scholar"><i class="fab fa-google-scholar"></i></a>
+            <a href="https://github.com/suhana13" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/suhana-bedi-486a551b5" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="https://x.com/BediSuhana42170" target="_blank" title="X"><i class="fab fa-x-twitter"></i></a>
+            <a href="mailto:suhana@stanford.edu" title="Email"><i class="fas fa-envelope"></i></a>
           </div>
         </div>
       </div>

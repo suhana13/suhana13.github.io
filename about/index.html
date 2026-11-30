@@ -3,7 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Suhana Bedi</title>
+    <title>About | Suhana Bedi</title>
+    <meta name="description" content="About Suhana Bedi: Stanford PhD candidate in Biomedical Data Science working on healthcare AI safety and evaluation. Experience at Google Research, Microsoft Research and Google." />
+    <meta property="og:title" content="About | Suhana Bedi" />
+    <meta property="og:description" content="Stanford PhD candidate working on healthcare AI safety and evaluation." />
+    <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
+    <meta property="og:url" content="https://suhana13.github.io/about/" />
     <!-- Bootstrap CSS -->
     <link
         rel="stylesheet"
@@ -19,7 +24,7 @@
         rel="stylesheet"
     />
     <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         :root {
             --stanford-red: #8C1515;
@@ -128,6 +133,31 @@
             color: var(--stanford-red);
         }
 
+        .cv-list {
+            list-style: none;
+            padding-left: 0;
+        }
+        .cv-list li {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 0 1rem;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        .cv-list li:last-child {
+            border-bottom: none;
+        }
+        .cv-list .when {
+            color: #6c757d;
+            white-space: nowrap;
+        }
+        .cv-list .detail {
+            flex-basis: 100%;
+            color: #555;
+            font-size: 0.95rem;
+        }
+
         @media (max-width: 768px) {
             h1 {
                 font-size: 2rem;
@@ -159,7 +189,8 @@
                 <ul class="navbar-nav ms-auto">
                     <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="/research/">Research</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/talks/">Talks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/assets/cv/cv.pdf" target="_blank">CV</a></li>
                 </ul>
             </div>
         </div>
@@ -168,28 +199,52 @@
     <main class="container my-5">
         <div class="content-section">
             <h1><span class="section-icon">🔬</span>About</h1>
-            <p class="lead">I'm a second-year PhD student in Biomedical Data Science at Stanford University, working at the <span class="highlight">fascinating intersection of AI and healthcare</span>. My focus is developing and evaluating foundation models that don't just perform well in controlled settings, but can actually <span class="accent-text">make a meaningful difference</span> in real medical practice.</p>
+            <p class="lead">I'm a PhD candidate in Biomedical Data Science at Stanford University (expected March 2027), advised by <strong>Nigam Shah</strong> and <strong>Sanmi Koyejo</strong>. I work on <span class="highlight">healthcare AI safety</span>: developing methods to uncover the failure modes of AI systems in medicine and building the <span class="accent-text">safeguards needed to deploy them safely</span>.</p>
 
             <h2><span class="section-icon">🚀</span>What I Do</h2>
-            <p>Here's the challenge that drives my research: <span class="accent-text">AI systems that excel in labs often struggle in hospitals</span>. We have models that perform brilliantly on medical exams, yet healthcare systems remain cautious about deploying them. The issue? Current evaluation methods are like testing a car only on a closed track – they miss how it actually performs in real-world traffic.</p>
+            <p>Here's the challenge that drives my research: <span class="accent-text">AI systems that excel in labs often struggle in hospitals</span>. Models ace medical licensing exams, yet health systems remain cautious about deploying them. Most evaluation is like testing a car only on a closed track: it misses how the car performs in real traffic.</p>
 
-            <p>I'm working to <span class="highlight">bridge this important gap</span> by creating evaluation frameworks that reflect the complexity of real clinical environments. This means testing AI systems not just with standard cases, but with the nuanced, interconnected challenges that clinicians face daily, where decisions impact entire care teams and patient outcomes.</p>
+            <p>My work closes that gap. Our <em>JAMA</em> systematic review of 519 studies showed that only 5% evaluated LLMs on real patient data. With 29 physicians, I co-led <strong>MedHELM</strong> (<em>Nature Medicine</em>), a holistic benchmark of 121 real clinical tasks. I built <strong>HealthAdminBench</strong> to test whether computer-use agents can actually complete end-to-end healthcare workflows, and Anthropic now uses it to evaluate Claude models. I also build safeguards: <strong>CARE</strong> is a conformal safety layer that flags unsupported content in AI-generated medical summaries for clinician review.</p>
 
-            <p>My research covers designing <span class="highlight">comprehensive benchmarks</span> that capture clinical complexity, conducting prospective studies in live health systems, and building better foundation models with scalable architectures. The ultimate goal is <span class="accent-text">enabling clinicians to confidently assess AI tools</span> before deployment, turning research prototypes into reliable, evidence-based systems that genuinely improve patient care.</p>
+            <p>Across these projects, I study the gap between strong benchmark performance and <span class="highlight">reliable, safe clinical use</span>. I work closely with Stanford Health Care, so this research connects directly to how AI tools are selected and deployed in practice.</p>
 
-            <p>This work is especially important as we see the emergence of large language models, vision-language systems, and multi-agent networks that require new evaluation approaches. Through my collaboration with Stanford Health Care, we're working to meaningfully connect advanced AI research with practical clinical applications.</p>
+            <h2><span class="section-icon">🧭</span>Experience</h2>
+            <ul class="cv-list">
+                <li><span><strong>Google Research</strong>, Research Intern, Health AI (AMIE)<strong></strong></span><span class="when">Jun&ndash;Sep 2026</span><span class="detail">Built ClinicalSense, an automated pipeline for visually grounded clinical video benchmarks. Contributed to evaluating AMIE for real-time video consultations.</span></li>
+                <li><span><strong>Microsoft Research</strong>, Research Intern, Health Futures<strong></strong></span><span class="when">Jun&ndash;Sep 2025</span><span class="detail">Pretrained a longitudinal multimodal foundation model (EHR, CT, histopathology) on 2.3M patient records for oncology risk prediction.</span></li>
+                <li><span><strong>Stanford University</strong>, PhD Researcher, Shah Lab &amp; STAIR Lab<strong></strong></span><span class="when">2023&ndash;present</span><span class="detail">MedHELM, HealthAdminBench, CARE, and evaluation of frontier LLMs and agents in medicine.</span></li>
+                <li><span><strong>Google</strong>, Student Researcher, Data Commons<strong></strong></span><span class="when">2022&ndash;2023</span><span class="detail">Built a biomedical knowledge graph of 300K+ entities and 950K triples across 25+ healthcare datasets.</span></li>
+                <li><span><strong>Institute for Systems Biology</strong>, Research Intern<strong></strong></span><span class="when">2021</span><span class="detail">Machine learning on multi-omics data for pregnancy-outcome biomarkers.</span></li>
+            </ul>
 
-            <h2><span class="section-icon">🎯</span>My Journey</h2>
-            <p>My path here took some interesting turns, and I think that's what makes it valuable. I earned my Bachelor's in Data Science from UT Dallas (summa cum laude), but my real learning came from diverse experiences – from molecular biology labs to Google's research teams, where I built biomedical knowledge graphs and developed systems to make clinical data more accessible.</p>
+            <h2><span class="section-icon">💼</span>Industry &amp; Venture</h2>
+            <ul class="cv-list">
+                <li><span><strong>Stealth AI Startup</strong>, Product &amp; AI Lead<strong></strong></span><span class="when">Jun&ndash;Oct 2026</span><span class="detail">Shipped HIPAA-ready voice AI to 130+ users and helped win three enterprise contracts.</span></li>
+                <li><span><strong>Treehub (AI Health Fund)</strong>, Venture Fellow, AI &amp; Healthcare<strong></strong></span><span class="when">2026&ndash;present</span><span class="detail">Co-led a product-market-fit residency for 20 computational health startups and led technical due diligence.</span></li>
+            </ul>
 
-            <p>This varied background, from analyzing multi-omics datasets to deploying production-scale AI systems, gives me a helpful dual perspective. I understand both the technical challenges of building robust models and the practical considerations of implementing them in clinical settings where reliability matters most.</p>
+            <h2><span class="section-icon">🏆</span>Honors</h2>
+            <ul class="cv-list">
+                <li><span><strong><em>JAMA</em> Research of the Year</strong></span><span class="when">2025</span></li>
+                <li><span><strong>Oral presentations: NeurIPS GenAI4Health (2026), KDD Agentic &amp; GenAI Evaluation Workshop (2025), PSB (2025)</strong></span><span class="when">2025&ndash;26</span></li>
+                <li><span><strong><em>JAMA</em> Editor&rsquo;s Choice</strong></span><span class="when">2024</span></li>
+                <li><span><strong>William R. Hewlett Fellowship, Stanford</strong></span><span class="when">2023&ndash;27</span></li>
+                <li><span><strong>Commencement Speaker, School of Natural Sciences &amp; Mathematics, UT Dallas</strong></span><span class="when">2023</span></li>
+                <li><span><strong>B.S. Data Science, summa cum laude; Academic Excellence Scholarship (full tuition), UT Dallas</strong></span><span class="when">2019&ndash;23</span></li>
+            </ul>
+
+            <h2><span class="section-icon">📰</span>Selected Media</h2>
+            <ul class="cv-list">
+                <li><span><strong><a href="https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do" target="_blank">Measuring What Medical AI Can Actually Do</a></strong></span><span class="when">Stanford HAI, Oct 2026</span></li>
+                <li><span><strong><a href="https://medicine.stanford.edu/news/stories/2026/01/clinical-ai-has-boomed.html" target="_blank">Clinical AI Has Boomed: State of Clinical AI Report</a></strong></span><span class="when">Stanford Medicine, Jan 2026</span></li>
+                <li><span><strong><a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications" target="_blank">Holistic Evaluation of Large Language Models for Medical Applications</a></strong></span><span class="when">Stanford HAI, Feb 2025</span></li>
+                <li><span><strong><a href="https://www.news-medical.net/news/20241018/Study-finds-health-care-evaluations-of-large-language-models-lacking-in-real-patient-data-and-bias-assessment.aspx" target="_blank">Health care evaluations of LLMs lack real patient data</a></strong></span><span class="when">News-Medical, Oct 2024</span></li>
+            </ul>
 
             <h2><span class="section-icon">💡</span>Beyond Research</h2>
-            <p>When I'm not buried in research, you'll find me at Pilates or out trying to catch waves (I recently got into surfing, and I love it). When I'm not focused on research, I really enjoy teaching and mentoring. I've led technical lectures on large language models and mentored over 70 students in applying data science to medical problems. There's something genuinely rewarding about helping students discover how they can use AI to contribute to healthcare.</p>
+            <p>I enjoy teaching and mentoring. As a TA for BIOMEDIN 215 (Data Science in Medicine), I gave a guest lecture on large language models and mentored more than 70 students on applying data science to clinical problems. I review for <em>Nature Medicine</em>, <em>NEJM AI</em>, <em>PLOS Medicine</em>, NeurIPS and ML4H. Outside research, you'll find me at Pilates or trying to catch waves (I recently got into surfing, and I love it).</p>
 
-            <p>What excites me most is that the next major advances in healthcare AI will likely come from collaborative efforts – people working together, questioning assumptions, and finding practical ways to bridge the gap between what's technically possible and what's clinically useful.</p>
-
-            <p>I'm always happy to discuss ideas, explore potential collaborations, or chat about the future of AI in medicine. Feel free to reach out!</p>
+            <p>I'm always happy to discuss ideas, collaborations or roles in healthcare AI. <a href="mailto:suhana@stanford.edu">Reach out by email</a>.</p>
         </div>
     </main>
 
@@ -198,14 +253,15 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start">
-                    <p>&copy; 2025 Suhana Bedi. All rights reserved.</p>
+                    <p>&copy; 2026 Suhana Bedi. All rights reserved.</p>
                 </div>
                 <div class="col-md-6 text-center text-md-end">
                     <div class="social-icons">
-                        <a href="https://github.com/suhana13" target="_blank"><i class="fab fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://twitter.com/" target="_blank"><i class="fab fa-twitter"></i></a>
-                        <a href="mailto:your.email@stanford.edu"><i class="fas fa-envelope"></i></a>
+                        <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank" title="Google Scholar"><i class="fab fa-google-scholar"></i></a>
+                        <a href="https://github.com/suhana13" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/suhana-bedi-486a551b5" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/BediSuhana42170" target="_blank" title="X"><i class="fab fa-x-twitter"></i></a>
+                        <a href="mailto:suhana@stanford.edu" title="Email"><i class="fas fa-envelope"></i></a>
                     </div>
                 </div>
             </div>
