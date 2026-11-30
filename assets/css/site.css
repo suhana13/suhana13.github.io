@@ -590,3 +590,35 @@ body.home .site-footer { background: var(--white); }
   .entry .thumb2 { max-width: 22rem; }
 }
 body.home .site-header .wrap, body.home .site-footer .wrap { max-width: 58rem; }
+
+/* ================= v11: real figures, thinking-forward content ================= */
+.intro-row .tag { font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem); font-weight: 600; color: var(--ink); }
+.intro-row .stats-line { color: var(--grey); font-size: 1rem; margin: 0.6rem 0 0; }
+.intro-row .stats-line b { color: var(--ink); }
+
+.entry .thumb2.fig { background: none; padding: 0; }
+.entry .thumb2.fig img { width: 100%; border: 1px solid #eeebe3; border-radius: 4px; background: #fff; }
+.entry .thumb2.fig img + img { margin-top: 0.4rem; }
+.entry .thumb2.fig figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.35rem; }
+.entry .subtitle { font-family: var(--serif); font-style: italic; color: var(--grey); font-size: 1.08rem; margin-bottom: 0.45rem; }
+.entry .impact { font-size: 0.98rem; margin-bottom: 0.35rem; }
+.entry .impact b { font-weight: 600; }
+.entry.text-only { grid-template-columns: minmax(0, 1fr); }
+.entry.text-only > div { max-width: 40em; }
+
+.block .question { font-family: var(--serif); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); line-height: 1.35; margin-bottom: 0.75rem; max-width: 32em; }
+.block .prose p { max-width: 38em; }
+
+.plain-list { margin: 0.25rem 0 1rem; padding-left: 1.15rem; max-width: 42em; }
+.plain-list li { margin-bottom: 0.55rem; }
+
+.questions { list-style: none; padding: 0; margin: 0.5rem 0 1rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 2.5rem; }
+.questions li { border-left: 3px solid var(--cardinal); padding-left: 0.9rem; }
+.questions b { display: block; font-family: var(--serif); font-size: 1.12rem; margin-bottom: 0.2rem; }
+.questions span { color: var(--grey); }
+
+@media (max-width: 760px) { .questions { grid-template-columns: minmax(0, 1fr); } }
+.entry { grid-template-columns: 21rem minmax(0, 1fr); }
+.entry .thumb2.fig { font-size: 1em; }
+@media (max-width: 760px) { .entry { grid-template-columns: minmax(0, 1fr); } }
+.entry .thumb2.fig { margin: 0; }

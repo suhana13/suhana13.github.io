@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <script>document.documentElement.classList.remove("no-js");</script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Suhana Bedi | Building AI that works in real-world healthcare</title>
-  <meta name="description" content="Suhana Bedi is a Stanford AI researcher and builder: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), with research at Google and Microsoft and startup product leadership." />
+  <title>Suhana Bedi | From what AI knows to what it can do</title>
+  <meta name="description" content="Suhana Bedi, Stanford PhD candidate: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), AI research at Google and Microsoft, and healthcare AI product and venture experience." />
   <link rel="canonical" href="https://suhana13.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://suhana13.github.io/" />
-  <meta property="og:title" content="Suhana Bedi | Building AI that works in real-world healthcare" />
-  <meta property="og:description" content="Suhana Bedi is a Stanford AI researcher and builder: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), with research at Google and Microsoft and startup product leadership." />
+  <meta property="og:title" content="Suhana Bedi | From what AI knows to what it can do" />
+  <meta property="og:description" content="Suhana Bedi, Stanford PhD candidate: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), AI research at Google and Microsoft, and healthcare AI product and venture experience." />
   <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@BediSuhana42170" />
@@ -40,11 +40,16 @@
       <div>
         <h1>Suhana Bedi</h1>
         <p class="role">PhD candidate, Stanford University</p>
-        <p class="tag">Building AI that works in real-world healthcare.</p>
-        <p>I'm an AI researcher and builder. I co-led <a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a> and
-        <a href="https://arxiv.org/abs/2604.09937">HealthAdminBench</a>, which are used by Anthropic, Microsoft and health systems
-        to evaluate models, and our <em>JAMA</em> review was named <a href="https://jamanetwork.com/journals/jama/fullarticle/2842894">Research of the Year</a>.
-        I've done research at Google and Microsoft, and led product at a health AI startup.</p>
+        <p class="tag">From what AI knows to what it can do.</p>
+        <p>I'm interested in how AI can fundamentally change the way healthcare is delivered. My work spans the science of
+        building reliable AI systems, the engineering of products people use, and the business of bringing new technologies to market.</p>
+        <p>At Stanford, I co-led <a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a> and
+        <a href="https://arxiv.org/abs/2604.09937">HealthAdminBench</a>, evaluation frameworks used by Anthropic, Microsoft and
+        health systems. My research has appeared in <em>Nature Medicine</em>, <em>JAMA</em> and ICLR, and received
+        <a href="https://jamanetwork.com/journals/jama/fullarticle/2842894">JAMA&rsquo;s Research of the Year</a> recognition.</p>
+        <p>Beyond academia, I've conducted AI research at Google and Microsoft, led the development and launch of healthcare AI
+        products, and worked with early-stage founders on building scalable businesses.</p>
+        <p class="stats-line"><b>29</b> publications, <b>1,900+</b> citations, <b>130+</b> AI product users</p>
         <p class="intro-links">
           <a href="mailto:suhana@stanford.edu">Email</a><a href="/assets/cv/cv.pdf">CV</a><a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/suhana-bedi-486a551b5">LinkedIn</a>
         </p>
@@ -53,96 +58,71 @@
 
     <hr class="rule" />
 
-    <section class="block" id="work">
-      <h2>Selected research</h2>
-      <p class="sub">AI models ace medical exams yet still fail at the everyday work of health care. I study why, and build ways to close the gap.</p>
+    <section class="block" id="research">
+      <h2>Research</h2>
+      <p class="question">Why don&rsquo;t better AI models necessarily make better AI systems?</p>
+      <div class="prose">
+        <p>An AI model can answer difficult medical questions yet fail to complete a routine insurance authorization. It can
+        generate a convincing diagnosis for the wrong reasons. It can perform well in isolation but fail when integrated into a larger system.</p>
+        <p>My research investigates this gap between AI capability and real-world performance. I develop methods to measure what AI
+        can actually do, understand where it breaks down, and build systems that remain reliable in complex environments.</p>
+      </div>
       <ul class="entries2">
           <li class="entry">
-            <div class="thumb2 anim" id="v-hab">
-            <div class="trace" role="img" aria-label="Illustrative agent run: four steps succeed, then the prior authorization submission is rejected.">
-              <div class="th">Agent run: prior authorization (illustrative)</div>
-              <ol aria-hidden="true">
-                <li class="ok"><b>&#10003;</b><span>open patient chart in EHR</span></li>
-                <li class="ok"><b>&#10003;</b><span>extract diagnosis and order</span></li>
-                <li class="ok"><b>&#10003;</b><span>sign in to payer portal</span></li>
-                <li class="ok"><b>&#10003;</b><span>complete request form</span></li>
-                <li class="fail"><b>&#10007;</b><span>submit request<span class="why">rejected: missing clinical justification</span></span></li>
-              </ol>
-            </div>
-            <div class="gap2" aria-label="Best subtask success 82.8 percent; best end-to-end task success 36.3 percent.">
-              <div class="row"><span>Best on subtasks</span><span class="bar"><i style="--w:82.8%"></i></span><span class="v">82.8%</span></div>
-              <div class="row hi"><span>Best end to end</span><span class="bar"><i style="--w:36.3%"></i></span><span class="v">36.3%</span></div>
-            </div>
-            </div>
+            <figure class="thumb2 fig"><img src="/images/research/hab-task.png" alt="HealthAdminBench task and subtask success rates by agent" loading="lazy" /><img src="/images/research/hab-subtask.png" alt="HealthAdminBench task and subtask success rates by agent" loading="lazy" /><figcaption>Task vs. subtask success, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench</a></h3>
-              <p class="one">Can AI agents handle the paperwork of health care? Agents get most steps right, yet the best completed only <strong>36.3%</strong> of tasks end to end.</p>
-              <p class="meta">Co-first author. NeurIPS 2026 GenAI4Health oral. Used in <a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">Anthropic&rsquo;s Claude system card</a>.</p>
+              <p class="subtitle">Getting the steps right is not the same as getting the job done.</p>
+              <p class="one">We built realistic healthcare software environments and 135 expert-defined tasks to evaluate whether AI agents can execute complex administrative workflows. Even the strongest agent in our study completed only <strong>36.3%</strong> of tasks end to end.</p>
+              <p class="meta">Co-first author. NeurIPS 2026 GenAI4Health oral.</p>
+              <p class="impact"><b>Impact:</b> Used by Anthropic to evaluate Claude Fable 5 and Mythos 5 (<a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">system card</a>).</p>
               <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
             </div>
           </li>
           <li class="entry">
-            <div class="thumb2 anim" id="v-medhelm">
-            <div class="ranges" role="img" aria-label="Score ranges of nine frontier models by category: patient communication 0.78 to 0.83, note generation 0.73 to 0.85, research assistance 0.65 to 0.75, decision support 0.56 to 0.72, administration 0.53 to 0.63.">
-              <div class="row"><span>Communication</span><span class="track"><span class="span" style="--a:63.3%;--len:8.3%" title="0.78 to 0.83"></span></span></div>
-              <div class="row"><span>Clinical notes</span><span class="track"><span class="span" style="--a:55.0%;--len:20.0%" title="0.73 to 0.85"></span></span></div>
-              <div class="row"><span>Research assistance</span><span class="track"><span class="span" style="--a:41.7%;--len:16.7%" title="0.65 to 0.75"></span></span></div>
-              <div class="row low"><span>Decision support</span><span class="track"><span class="span" style="--a:26.7%;--len:26.7%" title="0.56 to 0.72"></span></span></div>
-              <div class="row low"><span>Administration</span><span class="track"><span class="span" style="--a:21.7%;--len:16.7%" title="0.53 to 0.63"></span></span></div>
-              <div class="axis"><span></span><span><em>0.4</em><em>0.7</em><em>1.0</em></span></div>
-            </div>
-              <p class="viz-cap">Score range of nine frontier models, by task category.</p>
-            </div>
+            <figure class="thumb2 fig"><img src="/images/research/medhelm-heatmap.png" alt="Heatmap of mean MedHELM scores for nine models across five clinical task categories" loading="lazy" /><figcaption>Mean scores by model and task category, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a></h3>
-              <p class="one">Evaluating language models on 121 real clinical tasks, built with 29 clinicians. Models that ace exams struggle most with decision support and administration.</p>
-              <p class="meta">Co-first author and project co-lead. <em>Nature Medicine</em>, 2026. Integrated into <a href="https://github.com/microsoft/healthcare-ai-model-evaluator">Microsoft&rsquo;s evaluator</a>.</p>
+              <p class="subtitle">Knowing medicine is not the same as practicing it.</p>
+              <p class="one">I co-led an 83-author collaboration across Stanford and Microsoft, working with 29 clinicians to define 121 clinical tasks and develop a framework for evaluating AI on real healthcare work. Our findings reveal substantial differences in model capabilities that medical licensing exams fail to capture.</p>
+              <p class="meta">Co-first author and project co-lead. <em>Nature Medicine</em>, 2026.</p>
+              <p class="impact"><b>Impact:</b> Informs model selection at El Camino Health and is integrated into <a href="https://github.com/microsoft/healthcare-ai-model-evaluator">Microsoft&rsquo;s open-source healthcare AI evaluator</a>.</p>
               <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a></p>
             </div>
           </li>
           <li class="entry">
-            <div class="thumb2 anim" id="v-cs">
-            <ol class="pipe" aria-label="ClinicalSense pipeline steps">
-              <li>Telehealth consultation video</li>
-              <li>Watch with the audio masked</li>
-              <li>Break observations into atomic claims</li>
-              <li>Verify each claim by majority vote</li>
-              <li>Drop questions answerable from text alone</li>
-              <li class="end">A question that needs the video</li>
-            </ol>
-            </div>
+            <figure class="thumb2 fig"><img src="/images/research/amie-video.jpg" alt="Illustration of AMIE guiding a patient through a physical exam over a video call" loading="lazy" /><figcaption>From the AMIE video consultation paper.</figcaption></figure>
             <div>
               <h3><a href="https://openreview.net/forum?id=QwOFf0Lv3U">ClinicalSense</a></h3>
-              <p class="one">Does AI notice what a clinician sees on a video call? An automated pipeline that builds questions only the video can answer, <strong>90%</strong> correct on human review.</p>
-              <p class="meta">First author. Google Research (AMIE team), 2026. ML4H 2026.</p>
-              <p class="links"><a href="https://openreview.net/forum?id=QwOFf0Lv3U">Paper</a> <a href="https://arxiv.org/abs/2608.09861">AMIE paper</a></p>
+              <p class="subtitle">Can AI see what a physician sees?</p>
+              <p class="one">At Google Research, I developed an automated framework to evaluate whether multimodal AI systems recognize clinically meaningful audiovisual cues in telehealth consultations.</p>
+              <p class="meta">First author. Google Research, AMIE. ML4H 2026.</p>
+              <p class="links"><a href="https://openreview.net/forum?id=QwOFf0Lv3U">Paper</a> <a href="https://arxiv.org/abs/2608.09861">AMIE</a></p>
             </div>
           </li>
           <li class="entry">
-            <div class="thumb2 anim" id="v-care">
-            <div class="doc" role="img" aria-label="Illustration: an AI-written summary with one unsupported sentence flagged and one omission surfaced.">
-              <span class="ln" style="--w:92%"></span>
-              <span class="ln flag" style="--w:78%"></span>
-              <p class="tagx r">Flagged: not supported by the record</p>
-              <span class="ln" style="--w:85%"></span>
-              <span class="ln omit" style="--w:60%"></span>
-              <p class="tagx o">Surfaced: important detail left out</p>
-            </div>
-            <div class="gap2 care" aria-label="Omissions caught in clinician review: 50 percent without CARE, 79 percent with CARE.">
-              <p class="viz-cap" style="margin:0">Omissions caught in clinician review</p>
-              <div class="row"><span>Without CARE</span><span class="bar"><i style="--w:50.4%"></i></span><span class="v">50%</span></div>
-              <div class="row hi"><span>With CARE</span><span class="bar"><i style="--w:79%"></i></span><span class="v">79%</span></div>
-            </div>
-            </div>
+            <figure class="thumb2 fig"><img src="/images/research/care-summary.png" alt="CARE-verified medical summary with a flagged hallucination and a surfaced omission" loading="lazy" /><figcaption>A CARE-verified summary, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://arxiv.org/abs/2606.08969">CARE</a></h3>
-              <p class="one">A safety layer that uses conformal risk control to tell clinicians which parts of an AI summary to check. Review caught <strong>79%</strong> of omissions instead of 50%.</p>
+              <p class="subtitle">When AI makes mistakes, can we make those mistakes easier to catch?</p>
+              <p class="one">CARE uses conformal risk control to direct clinicians&rsquo; attention toward potential errors in AI-generated medical summaries. In a clinician study, it increased the proportion of omissions caught from 50% to <strong>79%</strong> without increasing review time.</p>
               <p class="meta">ML4H 2026.</p>
               <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
             </div>
           </li>
       </ul>
-      <p class="more"><a href="/research/">All publications</a></p>
+
+      <h3 style="font-size:1.25rem;margin:1.5rem 0 0.6rem">Other research highlights</h3>
+      <ul class="plain-list">
+        <li><b><em>JAMA</em>, 2025:</b> <a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">A systematic review of 519 studies</a>
+          revealed that healthcare AI evaluations rarely use real patient data. Selected for <a href="https://jamanetwork.com/journals/jama/fullarticle/2842894">JAMA&rsquo;s Research of the Year</a>.</li>
+        <li><b><em>JAMA Network Open</em>, 2025:</b> <a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Correct answers alone</a>
+          are insufficient evidence of reliable medical reasoning.</li>
+        <li><b>KDD 2025 workshop:</b> <a href="https://arxiv.org/abs/2506.06574">Independently optimizing AI agents</a> can make the overall system perform worse.</li>
+        <li><b>ICLR, 2025:</b> <a href="https://openreview.net/forum?id=zg3ec1TdAP">Developed and evaluated long-context foundation models</a> for
+          electronic health records, surpassing prior state-of-the-art performance on 9 of 14 clinical prediction tasks.</li>
+      </ul>
+      <p class="more"><a href="/research/">View all research</a></p>
     </section>
 
     <hr class="rule" />
@@ -151,43 +131,59 @@
       <h2>Building</h2>
       <p class="sub">Research tells me what AI can do. Building tells me what it takes for people to use it.</p>
       <ul class="entries2">
-          <li class="entry">
-            <div class="thumb2 anim" id="v-product">
-            <div class="wave" aria-hidden="true"><i style="--h:30%"></i><i style="--h:55%"></i><i style="--h:80%"></i><i style="--h:45%"></i><i style="--h:95%"></i><i style="--h:60%"></i><i style="--h:35%"></i><i style="--h:70%"></i><i style="--h:100%"></i><i style="--h:50%"></i><i style="--h:75%"></i><i style="--h:40%"></i><i style="--h:85%"></i><i style="--h:55%"></i><i style="--h:30%"></i><i style="--h:65%"></i><i style="--h:90%"></i><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:35%"></i></div>
-            <p class="wave-label">Conversational and voice AI for older adults and caregivers</p>
-            </div>
-            <div>
-              <h3><a href="/building/">Zero-to-one AI products</a></h3>
-              <p class="one">Led three conversational and voice AI products for older adults, caregivers and enterprise customers, reaching <strong>130+</strong> users.</p>
-              <p class="meta">Product and AI lead, health AI startup, 2026.</p>
-              <p class="links"><a href="/building/">Case study</a></p>
-            </div>
-          </li>
-          <li class="entry">
-            <div class="thumb2 anim" id="v-ventures">
-            <div class="funnel" role="img" aria-label="100+ founder interviews led to 20 startups in the residency.">
-              <div style="--w:100%">100+ founder screening interviews</div>
-              <div style="--w:45%">20 startups in the residency</div>
-            </div>
-            </div>
-            <div>
-              <h3><a href="/building/">Health AI ventures</a></h3>
-              <p class="one">Working with early-stage founders on what separates promising technology from a scalable business.</p>
-              <p class="meta">Venture fellow, Treehub (AI Health Fund), 2026&ndash;present.</p>
-              <p class="links"><a href="/building/">More</a></p>
-            </div>
-          </li>
+        <li class="entry text-only"><div>
+          <h3><a href="/building/">From idea to product</a></h3>
+          <p class="meta">Product and AI lead, healthcare AI startup</p>
+          <p>I led the development and launch of three AI products for older adults, caregivers and enterprise customers, reaching over 130 users.</p>
+          <p>My work spanned customer discovery, product strategy, AI engineering, user experience, enterprise positioning and deployment infrastructure.</p>
+          <p class="links"><a href="/building/">View case study</a></p>
+        </div></li>
+        <li class="entry text-only"><div>
+          <h3><a href="/building/">From technology to business</a></h3>
+          <p class="meta">Venture fellow, Treehub AI Health Fund</p>
+          <p>I work with early-stage founders to understand what separates promising technologies from scalable healthcare businesses.</p>
+          <p>I co-led a product-market-fit residency for 20 startups, conducted over 100 founder interviews, led technical due diligence
+          and supported the development of a $10M inaugural fund.</p>
+          <p class="links"><a href="/building/">More on my venture work</a></p>
+        </div></li>
       </ul>
     </section>
 
     <hr class="rule" />
 
+    <section class="block" id="questions">
+      <h2>Questions I'm thinking about</h2>
+      <ul class="questions">
+        <li><b>AI agents and autonomy</b><span>How do we move from systems that recommend actions to systems that reliably execute them?</span></li>
+        <li><b>The future of care delivery</b><span>What would healthcare look like if we designed it around the capabilities of AI, rather than fitting AI into existing workflows?</span></li>
+        <li><b>The economics of healthcare AI</b><span>Where will AI create the most value, who will capture it, and what makes a healthcare AI business defensible?</span></li>
+        <li><b>Trust and reliability</b><span>How do we make evaluation and verification foundational components of intelligent systems?</span></li>
+      </ul>
+    </section>
+
+    <hr class="rule" />
+
+    <section class="block" id="recognition">
+      <h2>Selected recognition and talks</h2>
+      <ul class="plain-list">
+        <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2842894">JAMA Research of the Year</a>, 2025</li>
+        <li>HealthAdminBench featured in <a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">Anthropic&rsquo;s Claude system card</a>, 2026</li>
+        <li>Keynote, Building Commons for Clinical LLMs, Paris, 2026</li>
+        <li>Invited talks at Google Health, MIT, Abridge, Hippocratic AI and UC Berkeley&ndash;UCSF</li>
+        <li>William R. Hewlett Fellow, Stanford University</li>
+      </ul>
+      <p class="more"><a href="/talks/">View all talks</a></p>
+    </section>
+
+    <hr class="rule" />
+
     <section class="closing" id="next">
-      <h2>What&rsquo;s next</h2>
-      <p class="belief">I believe the next frontier of healthcare AI is not medical knowledge but reliable execution: building systems
-      that act on what models know, inside real health organizations.</p>
-      <p>As I finish my PhD in 2027, I want to work with ambitious teams building health AI products and companies.
-      <a href="mailto:suhana@stanford.edu">Get in touch</a>.</p>
+      <h2>Looking ahead</h2>
+      <p>I believe some of the most important opportunities in AI lie beyond making models more intelligent. They lie in building
+      systems, products and organizations that turn that intelligence into meaningful outcomes.</p>
+      <p>Healthcare is an extraordinary opportunity for this transformation. As I complete my PhD in 2027, I'm excited to build and
+      scale technologies that help realize this potential.</p>
+      <p>I'd love to hear from people thinking about similar problems: <a href="mailto:suhana@stanford.edu">suhana@stanford.edu</a></p>
     </section>
   </main>
 
@@ -209,23 +205,5 @@
       </ul>
     </div>
   </footer>
-  <script>
-    (function () {
-      var els = document.querySelectorAll('.anim');
-      if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('final'); }); return; }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-        });
-      }, { threshold: 0.35 });
-      els.forEach(function (e) { io.observe(e); });
-      document.querySelectorAll('.replay').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var t = document.getElementById(b.getAttribute('data-for'));
-          t.classList.remove('in'); void t.offsetWidth; t.classList.add('in');
-        });
-      });
-    })();
-  </script>
 </body>
 </html>
