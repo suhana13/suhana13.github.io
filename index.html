@@ -1,439 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Suhana Bedi | Healthcare AI Safety &amp; Evaluation, Stanford</title>
-  <meta name="description" content="Suhana Bedi is a Stanford PhD candidate in Biomedical Data Science working on healthcare AI safety and evaluation: MedHELM (Nature Medicine), HealthAdminBench, CARE, and the JAMA Research of the Year review of healthcare LLM evaluation." />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Suhana Bedi | Medical AI Safety & Evaluation, Stanford</title>
+  <meta name="description" content="Suhana Bedi is a Stanford PhD candidate working on medical AI safety and evaluation: MedHELM (Nature Medicine), HealthAdminBench, CARE, and the JAMA Research of the Year review of healthcare LLM evaluation." />
+  <link rel="canonical" href="https://suhana13.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://suhana13.github.io/" />
-  <meta property="og:title" content="Suhana Bedi | Healthcare AI Safety &amp; Evaluation, Stanford" />
-  <meta property="og:description" content="Stanford PhD candidate building the benchmarks and safeguards for safe deployment of AI in medicine." />
+  <meta property="og:title" content="Suhana Bedi | Medical AI Safety & Evaluation, Stanford" />
+  <meta property="og:description" content="Suhana Bedi is a Stanford PhD candidate working on medical AI safety and evaluation: MedHELM (Nature Medicine), HealthAdminBench, CARE, and the JAMA Research of the Year review of healthcare LLM evaluation." />
   <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@BediSuhana42170" />
-  <!-- Bootstrap CSS -->
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-    integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
-    crossorigin="anonymous"
-  />
-  <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
-    rel="stylesheet"
-  />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <style>
-    body {
-      font-family: 'Montserrat', sans-serif;
-    }
-    .hero {
-      background-color: #8C1515; /* Stanford Cardinal */
-      color: #fff;
-      padding: 4rem 0;
-      text-align: center;
-    }
-    .hero img {
-      width: 350px;
-      height: 350px;
-      object-fit: cover;
-      border-radius: 50%;
-      margin-bottom: 1rem;
-      border: 3px solid white;
-    }
-    .hero h1 {
-      font-weight: 600;
-      margin-bottom: 1rem;
-    }
-    .hero p {
-      font-size: 1.2rem;
-      max-width: 700px;
-      margin: 0 auto 2rem auto;
-    }
-    .section-heading {
-      font-weight: 600;
-      margin-bottom: 1rem;
-      color: #8C1515;
-    }
-    .card {
-      border: none;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      border-radius: 8px;
-      height: 100%;
-      transition: transform 0.3s ease;
-    }
-    .card:hover {
-      transform: translateY(-5px);
-    }
-    .card-title {
-      font-weight: 600;
-      color: #8C1515;
-    }
-    .navbar {
-      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    }
-    .navbar-brand {
-      font-weight: 600;
-    }
-    .nav-item {
-      margin-left: 10px;
-    }
-    .btn-primary {
-      background-color: #8C1515;
-      border-color: #8C1515;
-    }
-    .btn-primary:hover {
-      background-color: #720e0e;
-      border-color: #720e0e;
-    }
-    .btn-outline-primary {
-      color: #8C1515;
-      border-color: #8C1515;
-    }
-    .btn-outline-primary:hover {
-      background-color: #8C1515;
-      border-color: #8C1515;
-    }
-    footer {
-      background-color: #f8f9fa;
-      padding: 2rem 0;
-      margin-top: 3rem;
-    }
-    .social-icons a {
-      color: #6c757d;
-      font-size: 1.5rem;
-      margin: 0 10px;
-      transition: color 0.3s;
-    }
-    .social-icons a:hover {
-      color: #8C1515;
-    }
-    .hero .social-icons a {
-      color: white;
-      font-size: 1.3rem;
-      margin: 0 15px;
-      opacity: 0.9;
-    }
-    .hero .social-icons a:hover {
-      color: white;
-      opacity: 1;
-    }
-    .cv-button {
-      display: inline-flex;
-      align-items: center;
-      padding: 0.5rem 1rem;
-      font-weight: 600;
-      border: 2px solid currentColor;
-      border-radius: 4px;
-      transition: all 0.3s;
-      margin: 0 15px;
-    }
-    .hero .cv-button {
-      color: white;
-      opacity: 0.9;
-    }
-    .hero .cv-button:hover {
-      color: white;
-      opacity: 1;
-      background: rgba(255,255,255,0.1);
-    }
-    .cv-button i {
-      margin-right: 8px;
-    }
-    .news-container {
-      max-height: 350px;
-      overflow-y: auto;
-      padding-right: 10px;
-    }
-    .news-container::-webkit-scrollbar {
-      width: 8px;
-    }
-    .news-container::-webkit-scrollbar-track {
-      background: #f1f1f1;
-      border-radius: 10px;
-    }
-    .news-container::-webkit-scrollbar-thumb {
-      background: #8C1515;
-      border-radius: 10px;
-    }
-    .news-container::-webkit-scrollbar-thumb:hover {
-      background: #720e0e;
-    }
-    .news-item {
-      border-left: 3px solid transparent;
-      transition: border-color 0.3s ease, background-color 0.3s ease;
-    }
-    .news-item:hover {
-      border-left-color: #8C1515;
-      background-color: #f8f9fa;
-    }
-    .news-item .news-date {
-      flex: 0 0 6.5rem;
-    }
-    .job-market {
-      display: inline-block;
-      background: rgba(255,255,255,0.15);
-      border: 1px solid rgba(255,255,255,0.5);
-      border-radius: 999px;
-      padding: 0.35rem 1rem;
-      font-size: 0.95rem;
-      margin-bottom: 1.5rem;
-      max-width: 100%;
-      overflow-wrap: anywhere;
-    }
-    .job-market a {
-      color: #fff;
-      font-weight: 600;
-    }
-    .stat-strip {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.5rem 2rem;
-      font-size: 1rem;
-      margin-bottom: 1.5rem;
-      opacity: 0.95;
-    }
-    .stat-strip strong {
-      font-size: 1.3rem;
-      margin-right: 0.3rem;
-    }
-    .highlight-card .card-text {
-      font-size: 0.95rem;
-    }
-    .highlight-card .venue {
-      font-size: 0.85rem;
-      color: #6c757d;
-      margin-bottom: 0.5rem;
-    }
-    .highlight-card .impact {
-      font-size: 0.9rem;
-      border-left: 3px solid #8C1515;
-      padding-left: 0.6rem;
-    }
-    @media (max-width: 576px) {
-      .hero img { width: 220px; height: 220px; }
-    }
-
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 <body>
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-light py-3 sticky-top">
-    <div class="container">
-      <a class="navbar-brand" href="/">Suhana Bedi</a>
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav"
-        aria-controls="navbarNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="/research/">Research</a></li>
-          <li class="nav-item"><a class="nav-link" href="/talks/">Talks</a></li>
-          <li class="nav-item"><a class="nav-link" href="/assets/cv/cv.pdf" target="_blank">CV</a></li>
-        </ul>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/">Suhana Bedi</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/research/">Research</a>
+        <a href="/talks/">Talks</a>
+        <a href="/assets/cv/cv.pdf">CV</a>
+        <a href="mailto:suhana@stanford.edu">Email</a>
+      </nav>
     </div>
-  </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container">
-      <img src="/images/headshot.jpg" alt="Suhana Bedi" />
-      <h1>Suhana Bedi</h1>
-      <p>
-        PhD candidate in Biomedical Data Science at Stanford, advised by Nigam Shah and Sanmi Koyejo.
-        I work on <span style="font-weight: 600">healthcare AI safety and evaluation</span>: finding where frontier models and
-        AI agents fail in medicine, and building the benchmarks and safeguards needed to deploy them safely.
-      </p>
-      <div class="job-market">
-        <i class="fas fa-briefcase me-1"></i> On the job market, 2026&ndash;27 &middot;
-        <a href="mailto:suhana@stanford.edu">suhana@stanford.edu</a>
-      </div>
-      <div class="stat-strip">
-        <span><strong>29</strong>publications</span>
-        <span><strong>1,900+</strong>citations</span>
-        <span><strong>Keynote</strong>Paris, 2026</span>
-      </div>
-      <div class="social-icons mb-3">
-        <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank" title="Google Scholar" aria-label="Google Scholar"><i class="fab fa-google-scholar"></i></a>
-        <a href="https://www.linkedin.com/in/suhana-bedi-486a551b5" target="_blank" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/suhana13" target="_blank" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://x.com/BediSuhana42170" target="_blank" title="X" aria-label="X"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://orcid.org/0000-0002-4502-4191" target="_blank" title="ORCID" aria-label="ORCID"><i class="fab fa-orcid"></i></a>
-      </div>
-      <div class="mb-4">
-        <a href="/assets/cv/cv.pdf" target="_blank" class="cv-button" title="Download CV">
-          <i class="fas fa-file-alt"></i>
-          Download CV
-        </a>
-      </div>
-      <a href="/about/" class="btn btn-light btn-lg">Learn More</a>
-    </div>
-  </section>
-
-  <!-- Main Content Section -->
-  <main class="container my-5">
-    <!-- Highlights Section -->
-    <div class="row mb-5">
-      <div class="col-12">
-        <h2 class="section-heading">Selected Work</h2>
-      </div>
-      <div class="col-md-6 col-lg-3 mb-4">
-        <div class="card highlight-card">
-          <div class="card-body">
-            <h3 class="card-title h5">HealthAdminBench</h3>
-            <p class="venue">NeurIPS GenAI4Health 2026 (Oral) &middot; first author</p>
-            <p class="card-text">135 tasks in simulated EHR, payer-portal and fax environments that measure where computer-use agents fail on real healthcare administrative work.</p>
-            <p class="impact">Used by Anthropic to evaluate Claude Fable 5 and Mythos 5.</p>
-            <a href="https://arxiv.org/abs/2604.09937" target="_blank" class="btn btn-sm btn-outline-primary me-1">Paper</a>
-            <a href="https://som-shahlab.github.io/health-admin-bench-website/" target="_blank" class="btn btn-sm btn-outline-primary">Website</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 mb-4">
-        <div class="card highlight-card">
-          <div class="card-body">
-            <h3 class="card-title h5">MedHELM</h3>
-            <p class="venue"><em>Nature Medicine</em> 2026 &middot; co-first author</p>
-            <p class="card-text">A 121-task benchmark of real clinical work, built with 29 physicians, scoring frontier models with an LLM jury validated against clinicians.</p>
-            <p class="impact">Used by El Camino Health and Microsoft; now a community project stewarded by Pacific AI.</p>
-            <a href="https://www.nature.com/articles/s41591-025-04151-2" target="_blank" class="btn btn-sm btn-outline-primary me-1">Paper</a>
-            <a href="https://crfm.stanford.edu/helm/medhelm/latest/" target="_blank" class="btn btn-sm btn-outline-primary">Leaderboard</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 mb-4">
-        <div class="card highlight-card">
-          <div class="card-body">
-            <h3 class="card-title h5">Evaluating Healthcare LLMs</h3>
-            <p class="venue"><em>JAMA</em> 2025 &middot; co-first author</p>
-            <p class="card-text">A systematic review of 519 studies showing only 5% evaluated LLMs on real patient data. The field's most-cited review of healthcare LLM evaluation.</p>
-            <p class="impact">JAMA Research of the Year &middot; Editor's Choice &middot; ~950 citations.</p>
-            <a href="https://jamanetwork.com/journals/jama/fullarticle/2825147" target="_blank" class="btn btn-sm btn-outline-primary">Paper</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6 col-lg-3 mb-4">
-        <div class="card highlight-card">
-          <div class="card-body">
-            <h3 class="card-title h5">CARE</h3>
-            <p class="venue">ML4H 2026 &middot; first author</p>
-            <p class="card-text">A conformal safety layer that flags unsupported content in AI-generated medical summaries for clinician review.</p>
-            <p class="impact">Cuts review flags by up to 5&times; while meeting preset safety thresholds.</p>
-            <a href="https://arxiv.org/abs/2606.08969" target="_blank" class="btn btn-sm btn-outline-primary">Paper</a>
-          </div>
-        </div>
-      </div>
-      <div class="col-12 text-center">
-        <a href="/research/" class="btn btn-primary">All research &rarr;</a>
-      </div>
-    </div>
-
-    <!-- Recent News Section -->
-    <div class="row">
-      <div class="col-12">
-        <h2 class="section-heading">Recent News</h2>
-        <div class="card">
-          <div class="card-body">
-            <div class="news-container">
-              <ul class="list-group list-group-flush">
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Fall 2026</span>
-                  <span><strong>HealthAdminBench</strong> selected for an <strong>oral</strong> at the NeurIPS 2026 GenAI4Health Workshop.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Fall 2026</span>
-                  <span>Two first-author papers at <strong>ML4H 2026</strong>: <em>CARE</em> (Proceedings) and <em>ClinicalSense</em> (Findings).</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Oct 2026</span>
-                  <span><strong>Keynote</strong> in Paris at Building Commons for Clinical LLMs (Health Data Hub, French Ministry of Health): "From Answers to Action: Building the Evaluation Stack for Healthcare AI."</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Jun 2026</span>
-                  <span>Started a Research Internship at <strong>Google Research</strong> (Health AI, AMIE), building visually grounded benchmarks for telehealth video.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">May 2026</span>
-                  <span><strong>Spotlight Speaker</strong> at SAIL 2026: "Connecting Holistic Evaluation to Real-World Implementation: MedHELM and ChatEHR."</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Apr 2026</span>
-                  <span>Released <strong>HealthAdminBench</strong>, a benchmark for computer-use agents on healthcare administration.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Mar 2026</span>
-                  <span>Invited speaker at the Stanford Computational Medicine Research Colloquium (<a href="https://www.youtube.com/watch?v=EH3SNJo1I1o" target="_blank">video</a>).</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Jan 2026</span>
-                  <span><strong>MedHELM</strong> published in <em>Nature Medicine</em>.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">2025</span>
-                  <span>Our <em>JAMA</em> systematic review of healthcare LLM evaluation named <strong>JAMA Research of the Year</strong>.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Aug 2025</span>
-                  <span>"Fidelity of Medical Reasoning in Large Language Models" published in <em>JAMA Network Open</em>.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Aug 2025</span>
-                  <span>Optimization Paradox paper presented as an <strong>oral</strong> at the KDD 2025 Agentic &amp; GenAI Evaluation Workshop.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Jun 2025</span>
-                  <span>Research Intern at <strong>Microsoft Research</strong> Health Futures.</span>
-                </li>
-                <li class="list-group-item d-flex news-item">
-                  <span class="text-muted me-3 news-date">Feb 2025</span>
-                  <span>MedHELM launched with Stanford HAI and CRFM (<a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications" target="_blank">announcement</a>).</span>
-                </li>
-              </ul>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <div class="hero-id">
+            <img src="/images/headshot.jpg" alt="Portrait of Suhana Bedi" width="64" height="64" />
+            <div class="who">
+              <strong>Suhana Bedi</strong>
+              <span>PhD candidate, Biomedical Data Science, Stanford</span>
             </div>
           </div>
+          <h1 class="thesis">I find where AI fails in medicine, and build the evaluations and safeguards that catch it.</h1>
+          <p class="hero-lede">My benchmarks are published in <em>Nature Medicine</em> and <em>JAMA</em>, and are used by Anthropic,
+          Microsoft and El Camino Health to test models before they reach clinicians and patients.
+          Advised by Nigam Shah and Sanmi Koyejo.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="mailto:suhana@stanford.edu">Email me</a>
+            <a class="btn btn-line" href="/assets/cv/cv.pdf">Download CV</a>
+          </div>
+          <p class="status">On the job market for medical AI safety roles, 2026&ndash;27</p>
+        </div>
+
+        <div>
+          <div class="trace play" id="trace" role="img" aria-label="An AI agent completes four steps of a prior authorization task, then fails at submission because required clinical justification is missing.">
+            <div class="trace-head">
+              <strong>Agent run: prior authorization, lumbar MRI</strong>
+              <span>payer portal</span>
+            </div>
+            <ol aria-hidden="true">
+              <li class="ok"><span class="mark">&#10003;</span><span class="act">open patient chart in EHR</span></li>
+              <li class="ok"><span class="mark">&#10003;</span><span class="act">extract diagnosis and imaging order</span></li>
+              <li class="ok"><span class="mark">&#10003;</span><span class="act">sign in to payer portal</span></li>
+              <li class="ok"><span class="mark">&#10003;</span><span class="act">complete request form</span></li>
+              <li class="ok"><span class="mark">&#10003;</span><span class="act">attach clinical note</span></li>
+              <li class="fail"><span class="mark">&#10007;</span><span class="act">submit request
+                <span class="why">rejected: no documented trial of conservative therapy</span></span></li>
+            </ol>
+            <div class="trace-foot">
+              <p>The best frontier agent completes <b>36%</b> of these tasks.</p>
+              <button class="replay" id="replay" type="button">Replay</button>
+            </div>
+          </div>
+          <p class="trace-caption">Illustrative run of a task from <a href="#stress-test">HealthAdminBench</a>, my benchmark of 135 healthcare administration tasks for computer-use agents.</p>
         </div>
       </div>
-    </div>
-  </main>
+    </section>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6 text-center text-md-start">
-          <p>&copy; 2026 Suhana Bedi. All rights reserved.</p>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <h2 class="section-title" id="research-title">Research</h2>
+        <p class="section-intro">Medical AI is usually judged by exam scores. I work on what those scores miss:
+        measuring models on real clinical work, finding how they fail, and building safeguards for safe deployment.</p>
+      <div class="band" id="measure">
+        <div class="band-label">
+          <h3>Measure</h3>
+          <p>Evaluations that reflect real clinical work, not licensing exams.</p>
         </div>
-        <div class="col-md-6 text-center text-md-end">
-          <div class="social-icons">
-            <a href="https://github.com/suhana13" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/suhana-bedi-486a551b5" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://x.com/BediSuhana42170" target="_blank" title="X"><i class="fab fa-x-twitter"></i></a>
+        <div>
+          <article class="flagship">
+            <div>
+              <h4><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM: holistic evaluation of LLMs for medical tasks</a></h4>
+              <p class="venue"><em>Nature Medicine</em>, 2026. Co-first author, with Stanford CRFM and Stanford Health Care.</p>
+              <p class="what">A taxonomy of 121 real clinical tasks built with 29 physicians, and a benchmark that scores frontier models using an LLM jury validated against clinician ratings.</p>
+              <p class="adopted"><strong>In use:</strong> model selection at El Camino Health, Microsoft&rsquo;s open-source evaluator, and a community project stewarded by Pacific AI.</p>
+              <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://github.com/stanford-crfm/helm">Code</a></p>
+            </div>
+            <figure><img src="/images/research/medhelm.png" alt="Figure from MedHELM: holistic evaluation of LLMs for medical tasks" loading="lazy" /></figure>
+          </article>
+          <ul class="related">
+            <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Testing and evaluation of health care applications of LLMs</a><span class="tag">Research of the Year</span><span class="v"><em>JAMA</em>, 2025. Only 5% of 519 studies used real patient data. About 950 citations.</span></li>
+            <li><a href="https://www.nature.com/articles/s41591-025-04094-8">How to interpret &ldquo;zero-shot&rdquo; results from generative EHR models</a><span class="v"><em>Nature Medicine</em> Comment, 2026</span></li>
+            <li><a href="https://arxiv.org/abs/2505.10573">Measurement to Meaning: validity in AI evaluation</a><span class="v">NeurIPS 2025 LLM Evaluation Workshop</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="band" id="stress-test">
+        <div class="band-label">
+          <h3>Stress-test</h3>
+          <p>Finding how frontier models and agents fail before patients do.</p>
+        </div>
+        <div>
+          <article class="flagship no-fig">
+            <div>
+              <h4><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench: computer-use agents on healthcare administration</a></h4>
+              <p class="venue">NeurIPS 2026 GenAI4Health Workshop <span class="tag">Oral</span>. First author.</p>
+              <p class="what">Simulated EHR, payer-portal and fax environments with 135 expert-defined tasks, from prior authorization to appeals and denials. Agents that answer medical questions well still fail most end-to-end workflows.</p>
+              <p class="adopted"><strong>In use:</strong> Anthropic used HealthAdminBench to evaluate Claude Fable 5 and Mythos 5.</p>
+              <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
+            </div>
+          </article>
+          <ul class="related">
+            <li><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Fidelity of medical reasoning in LLMs</a><span class="v"><em>JAMA Network Open</em>, 2025. Accuracy of six frontier models drops 9&ndash;38 points when the right answer becomes &ldquo;none of the above.&rdquo;</span></li>
+            <li><a href="https://arxiv.org/abs/2605.15000">Premature closure in frontier LLMs</a><span class="v">2026. Models commit to a diagnosis before considering alternatives.</span></li>
+            <li><a href="https://arxiv.org/abs/2506.06574">The optimization paradox in clinical multi-agent systems</a><span class="tag">Oral</span><span class="v">KDD 2025 workshop. Better components can make a worse system.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="band" id="safeguard">
+        <div class="band-label">
+          <h3>Safeguard</h3>
+          <p>Mitigations with guarantees, so clinicians review what matters.</p>
+        </div>
+        <div>
+          <article class="flagship no-fig">
+            <div>
+              <h4><a href="https://arxiv.org/abs/2606.08969">CARE: a conformal safety layer for medical summarization</a></h4>
+              <p class="venue">ML4H 2026 Proceedings and NeurIPS 2026 GenAI4Health Workshop.</p>
+              <p class="what">Flags unsupported statements in AI-generated medical summaries for clinician review, with statistical guarantees on what gets missed.</p>
+              <p class="adopted"><strong>Result:</strong> up to 5&times; fewer review flags while meeting preset safety thresholds.</p>
+              <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
+            </div>
+          </article>
+          <ul class="related">
+            <li><a href="https://openreview.net/forum?id=GwwXVqgPqo">VeriFact-Chart: verifying AI clinical summaries at production scale</a><span class="v">ML4H 2026 Findings, with Stanford Health Care</span></li>
+            <li><a href="https://openreview.net/forum?id=QwOFf0Lv3U">ClinicalSense: visually grounded benchmarks for clinical video</a><span class="v">ML4H 2026 Findings. Built during my Google Research internship.</span></li>
+            <li><a href="https://openreview.net/forum?id=sm9Udj2c6u">Detecting race-based medicine with LLMs</a><span class="v">AAAI Spring Symposium, 2024</span></li>
+          </ul>
+        </div>
+      </div>
+        <p style="margin-top:2rem"><a href="/research/"><strong>All 29 publications</strong></a></p>
+      </div>
+    </section>
+
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="wrap">
+        <h2 class="section-title" id="background-title">Background</h2>
+        <div class="cols">
+          <div>
+            <h3>Experience</h3>
+            <ul class="entries">
+              <li><span class="t">Google Research, Health AI (AMIE)</span><span class="d">2026</span>
+                <span class="s">Research intern. Automated benchmarks for clinical cues in telehealth video; evaluation of AMIE for real-time video consultations.</span></li>
+              <li><span class="t">Microsoft Research, Health Futures</span><span class="d">2025</span>
+                <span class="s">Research intern. Pretrained a multimodal foundation model on EHR, CT and pathology from 2.3M patients for oncology risk prediction.</span></li>
+              <li><span class="t">Stanford, Shah Lab and STAIR Lab</span><span class="d">2023&ndash;</span>
+                <span class="s">PhD research with Stanford Health Care on evaluating and deploying clinical LLMs, including ChatEHR.</span></li>
+              <li><span class="t">Health AI startup and Treehub</span><span class="d">2026</span>
+                <span class="s">Product and AI lead shipping HIPAA-ready voice AI to 130+ older adults; venture fellow at an AI health fund.</span></li>
+              <li><span class="t">Google, Data Commons</span><span class="d">2022&ndash;23</span>
+                <span class="s">Student researcher. Biomedical knowledge graph of 300K+ entities from 25+ health datasets.</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Recognition</h3>
+            <ul class="entries">
+              <li><span class="t"><em>JAMA</em> Research of the Year</span><span class="d">2025</span>
+                <span class="s">For the systematic review of healthcare LLM evaluation, also an Editor&rsquo;s Choice.</span></li>
+              <li><span class="t">Keynote, Building Commons for Clinical LLMs</span><span class="d">2026</span>
+                <span class="s">Health Data Hub, French Ministry of Health, Paris.</span></li>
+              <li><span class="t">Spotlight speaker, SAIL</span><span class="d">2026</span>
+                <span class="s">Symposium on AI in Learning Health Systems.</span></li>
+              <li><span class="t">Oral presentations</span><span class="d">2025&ndash;26</span>
+                <span class="s">NeurIPS GenAI4Health, KDD Agentic AI Evaluation Workshop, Pacific Symposium on Biocomputing.</span></li>
+              <li><span class="t">William R. Hewlett Fellowship</span><span class="d">2023&ndash;27</span>
+                <span class="s">Stanford University. B.S. Data Science, summa cum laude, UT Dallas.</span></li>
+            </ul>
           </div>
         </div>
       </div>
-    </div>
-  </footer>
+    </section>
 
-  <!-- Bootstrap JS -->
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
-    crossorigin="anonymous"
-  ></script>
+    <section class="section" id="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <h2 class="section-title" id="news-title">Recent</h2>
+        <ul class="news">
+          <li><time>Fall 2026</time><span>HealthAdminBench accepted as an oral at the NeurIPS 2026 GenAI4Health Workshop.</span></li>
+          <li><time>Fall 2026</time><span>CARE and ClinicalSense accepted at ML4H 2026.</span></li>
+          <li><time>Oct 2026</time><span>Keynote in Paris: &ldquo;From answers to action: building the evaluation stack for healthcare AI.&rdquo;</span></li>
+          <li><time>May 2026</time><span>Spotlight talk at SAIL on MedHELM and ChatEHR.</span></li>
+          <li><time>Mar 2026</time><span>Stanford Computational Medicine Colloquium. <a href="/talks/">Watch the talk</a>.</span></li>
+          <li><time>Jan 2026</time><span>MedHELM published in <em>Nature Medicine</em>.</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>I'm looking for research roles in medical AI safety and evaluation, starting in 2027.
+      I'm also happy to talk about collaborations, talks or reviewing.</p>
+      <a class="mail" href="mailto:suhana@stanford.edu">suhana@stanford.edu</a>
+      <ul class="elsewhere">
+        <li><a href="/assets/cv/cv.pdf">CV (PDF)</a></li>
+        <li><a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/suhana-bedi-486a551b5">LinkedIn</a></li>
+        <li><a href="https://github.com/suhana13">GitHub</a></li>
+        <li><a href="https://x.com/BediSuhana42170">X</a></li>
+        <li><a href="https://orcid.org/0000-0002-4502-4191">ORCID</a></li>
+      </ul>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="wrap">&copy; 2026 Suhana Bedi</div>
+  </footer>
+  <script>
+    (function () {
+      var trace = document.getElementById('trace');
+      var btn = document.getElementById('replay');
+      if (!trace || !btn) return;
+      btn.addEventListener('click', function () {
+        trace.classList.remove('play');
+        void trace.offsetWidth;
+        trace.classList.add('play');
+      });
+    })();
+  </script>
 </body>
 </html>

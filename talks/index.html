@@ -1,351 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Talks | Suhana Bedi</title>
   <meta name="description" content="Keynotes and invited talks by Suhana Bedi on evaluating and safely deploying AI in medicine." />
+  <link rel="canonical" href="https://suhana13.github.io/talks/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://suhana13.github.io/talks/" />
   <meta property="og:title" content="Talks | Suhana Bedi" />
   <meta property="og:description" content="Keynotes and invited talks by Suhana Bedi on evaluating and safely deploying AI in medicine." />
   <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
-  <meta property="og:url" content="https://suhana13.github.io/talks/" />
-  <!-- Bootstrap CSS -->
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
-    integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM"
-    crossorigin="anonymous"
-  />
-  <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@BediSuhana42170" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
-    rel="stylesheet"
-  />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-  <style>
-    :root {
-      --stanford-red: #8C1515;
-      --text-color: #2D2D2D;
-      --light-gray: #f8f9fa;
-    }
-
-    body {
-      font-family: 'Montserrat', sans-serif;
-      color: var(--text-color);
-    }
-
-    .navbar {
-      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-    }
-
-    .navbar-brand {
-      font-weight: 600;
-    }
-
-    .nav-item {
-      margin-left: 10px;
-    }
-
-    h1 {
-      color: var(--stanford-red);
-      font-weight: 600;
-      margin-bottom: 2rem;
-    }
-
-    .card {
-      border: none;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      border-radius: 8px;
-      margin-bottom: 2rem;
-      transition: transform 0.3s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-    }
-
-    .card-title {
-      color: var(--stanford-red);
-      font-weight: 600;
-      font-size: 1.4rem;
-      margin-bottom: 1rem;
-    }
-
-    .collaborators {
-      color: #666;
-      margin-bottom: 1rem;
-    }
-
-    .research-img {
-      width: 100%;
-      border-radius: 8px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      margin-bottom: 1rem;
-      max-height: 400px;
-      object-fit: contain;
-      background-color: #f8f9fa;
-      padding: 1rem;
-    }
-
-    .btn-outline-primary {
-      color: var(--stanford-red);
-      border-color: var(--stanford-red);
-    }
-
-    .btn-outline-primary:hover {
-      background-color: var(--stanford-red);
-      border-color: var(--stanford-red);
-      color: white;
-    }
-
-    footer {
-      background-color: var(--light-gray);
-      padding: 2rem 0;
-      margin-top: 3rem;
-    }
-
-    .social-icons a {
-      color: #6c757d;
-      font-size: 1.5rem;
-      margin: 0 10px;
-      transition: color 0.3s;
-    }
-
-    .social-icons a:hover {
-      color: var(--stanford-red);
-    }
-
-    .research-img {
-      max-height: 260px;
-    }
-    .badge-award {
-      background-color: var(--stanford-red);
-      color: #fff;
-      font-weight: 600;
-      font-size: 0.75rem;
-      margin-right: 0.3rem;
-    }
-    .impact {
-      border-left: 3px solid var(--stanford-red);
-      padding-left: 0.7rem;
-      color: #444;
-    }
-    .venue {
-      font-weight: 600;
-      color: #444;
-    }
-    .pub-list li {
-      margin-bottom: 0.9rem;
-    }
-    .pub-list .pub-title {
-      font-weight: 600;
-    }
-    h2.section-heading {
-      color: var(--stanford-red);
-      font-weight: 600;
-      font-size: 1.6rem;
-      margin: 2.5rem 0 1.5rem;
-    }
-    .lead {
-      font-size: 1.2rem;
-      line-height: 1.6;
-      color: #4a4a4a;
-      max-width: 800px;
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:ital,wght@0,400..800;1,400..600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/site.css" />
 </head>
 <body>
-  <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-light py-3 sticky-top">
-    <div class="container">
-      <a class="navbar-brand" href="/">Suhana Bedi</a>
-      <button
-        class="navbar-toggler"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#navbarNav"
-        aria-controls="navbarNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="/about/">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="/research/">Research</a></li>
-          <li class="nav-item"><a class="nav-link active" href="/talks/">Talks</a></li>
-          <li class="nav-item"><a class="nav-link" href="/assets/cv/cv.pdf" target="_blank">CV</a></li>
-        </ul>
-      </div>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="/">Suhana Bedi</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/research/">Research</a>
+        <a href="/talks/" aria-current="page">Talks</a>
+        <a href="/assets/cv/cv.pdf">CV</a>
+        <a href="mailto:suhana@stanford.edu">Email</a>
+      </nav>
     </div>
-  </nav>
-
-  <!-- Page Header -->
-  <header class="container mt-5">
-    <h1>Talks</h1>
-    <p class="lead mb-4">Keynotes, invited talks and orals on evaluating and safely deploying AI in medicine.</p>
   </header>
 
-  <main class="container my-5">
-    <h2 class="section-heading">Featured Recording</h2>
-    <div class="card">
-      <div class="card-body p-4">
-        <div class="ratio ratio-16x9 mb-3">
-          <iframe src="https://www.youtube-nocookie.com/embed/EH3SNJo1I1o" title="MedHELM: Stanford Computational Medicine Research Colloquium" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-        </div>
-        <p class="mb-0"><strong>Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM</strong>, Stanford Computational Medicine Research Colloquium, March 2026.</p>
-      </div>
+  <main id="main" class="wrap">
+    <div class="page-head">
+      <h1>Talks</h1>
+      <p>Keynotes, invited talks and orals on evaluating and safely deploying AI in medicine.</p>
     </div>
 
-    <h2 class="section-heading">Invited Talks &amp; Presentations</h2>
-    <div class="card">
-      <div class="card-body p-4">
-      <ul class="list-group list-group-flush">
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Keynote</span> &ldquo;From Answers to Action: Building the Evaluation Stack for Healthcare AI&rdquo; <span class="venue">Building Commons for Clinical LLMs, Health Data Hub (French Ministry of Health), Paris</span></div>
-            <span class="text-muted text-nowrap">Oct 2026</span>
-          </div>
-          <div class="mt-2"><a href="https://health-data-hub.fr/page/building-commons-clinical-llms-international-conference" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fas fa-calendar"></i> Event</a> <a href="https://health-data-hub.fr/sites/default/files/2026-10/CONFERENCE%20PROCEEDINGS.pdf" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fas fa-file-pdf"></i> Proceedings</a></div>
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Spotlight</span> &ldquo;Connecting Holistic Evaluation to Real-World Implementation: MedHELM and ChatEHR&rdquo; <span class="venue">Symposium on AI in Learning Health Systems (SAIL 2026)</span></div>
-            <span class="text-muted text-nowrap">May 2026</span>
-          </div>
-          <div class="mt-2"><a href="https://sail.health/event/sail-2026/profiles/suhana-bedi/" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fas fa-user"></i> Speaker profile</a></div>
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Holistic Evaluation of Large Language Models for Medical Tasks with MedHELM&rdquo; <span class="venue">Stanford Computational Medicine Research Colloquium</span></div>
-            <span class="text-muted text-nowrap">Mar 2026</span>
-          </div>
-          <div class="mt-2"><a href="https://www.youtube.com/watch?v=EH3SNJo1I1o" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fab fa-youtube"></i> Video</a></div>
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Responsible AI in Healthcare&rdquo; <span class="venue">Hippocratic AI</span></div>
-            <span class="text-muted text-nowrap">Feb 2026</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Evaluating Healthcare AI for Real-World Use&rdquo; <span class="venue">UC Berkeley &amp; UCSF Joint Seminar</span></div>
-            <span class="text-muted text-nowrap">2026</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Evaluating LLMs for Reasoning and Real-World Use in Medicine&rdquo; <span class="venue">BrainX</span></div>
-            <span class="text-muted text-nowrap">Jan 2026</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Oral</span> &ldquo;The Optimization Paradox in Clinical AI Multi-Agent Systems&rdquo; <span class="venue">KDD 2025 Workshop on Evaluation and Trustworthiness of Agentic and Generative AI, Toronto</span></div>
-            <span class="text-muted text-nowrap">Aug 2025</span>
-          </div>
-          <div class="mt-2"><a href="https://kdd-eval-workshop.github.io/genai-evaluation-kdd2025/" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fas fa-calendar"></i> Workshop</a></div>
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Evaluating Healthcare LLMs: From Benchmarks to Real-World Advances&rdquo; <span class="venue">AHLI CHIL 2025 Doctoral Symposium, Berkeley</span></div>
-            <span class="text-muted text-nowrap">Jun 2025</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Difficult Methodological Challenges in Evaluating AI in Health&rdquo; <span class="venue">Google Health, Mountain View</span></div>
-            <span class="text-muted text-nowrap">2025</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="venue">Abridge</span></div>
-            <span class="text-muted text-nowrap">2025</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Panel</span> &ldquo;Evaluating Large Language Models with Frameworks and Tools for Healthcare&rdquo; <span class="venue">BrainX Community Live</span></div>
-            <span class="text-muted text-nowrap">Jan 2025</span>
-          </div>
-          <div class="mt-2"><a href="https://youtu.be/qXC4SM4NtGk" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fab fa-youtube"></i> Video</a></div>
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Oral</span> &ldquo;QUEST-AI: Question Generation, Verification, and Refinement using AI for USMLE-Style Exams&rdquo; <span class="venue">Pacific Symposium on Biocomputing (PSB 2025), Hawai&lsquo;i</span></div>
-            <span class="text-muted text-nowrap">Jan 2025</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;LLMs for Operational Efficiency and Enhancing Clinical Support Systems&rdquo; <span class="venue">AI + Health Conference, Stanford University</span></div>
-            <span class="text-muted text-nowrap">Dec 2024</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div>&ldquo;Testing and Evaluation of Health Care Applications of Large Language Models&rdquo; <span class="venue">Healthy ML Group, MIT</span></div>
-            <span class="text-muted text-nowrap">2024</span>
-          </div>
-          
-        </li>
-        <li class="list-group-item px-0 py-3">
-          <div class="d-flex justify-content-between gap-3">
-            <div><span class="badge badge-award">Commencement</span> <span class="venue">Class speaker, UT Dallas, School of Natural Sciences &amp; Mathematics</span></div>
-            <span class="text-muted text-nowrap">May 2023</span>
-          </div>
-          <div class="mt-2"><a href="https://www.youtube.com/live/2s0JacWw4ug?t=1070" target="_blank" class="btn btn-outline-primary btn-sm ms-1"><i class="fab fa-youtube"></i> Video</a></div>
-        </li>
+    <section class="pub-group">
+      <h2>Featured</h2>
+      <p>MedHELM at the Stanford Computational Medicine Research Colloquium, March 2026.</p>
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/EH3SNJo1I1o" title="MedHELM talk, Stanford Computational Medicine Research Colloquium" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </section>
+
+    <section class="pub-group">
+      <h2>All talks</h2>
+      <p>Also: MEDS tutorial presenter at KDD 2025, and research roundtable contributor at CHIL 2025 (<a href="https://arxiv.org/abs/2510.15217">report</a>).</p>
+      <ul class="talk-list">
+        <li><span class="tt">From answers to action: building the evaluation stack for healthcare AI</span><span class="td">Oct 2026</span><span class="tv">Keynote, Building Commons for Clinical LLMs, Health Data Hub (French Ministry of Health), Paris</span><span class="tl"><a href="https://health-data-hub.fr/page/building-commons-clinical-llms-international-conference">Event</a> <a href="https://health-data-hub.fr/sites/default/files/2026-10/CONFERENCE%20PROCEEDINGS.pdf">Proceedings</a></span></li>
+        <li><span class="tt">Connecting holistic evaluation to real-world implementation: MedHELM and ChatEHR</span><span class="td">May 2026</span><span class="tv">Spotlight speaker, Symposium on AI in Learning Health Systems (SAIL)</span><span class="tl"><a href="https://sail.health/event/sail-2026/profiles/suhana-bedi/">Speaker page</a></span></li>
+        <li><span class="tt">Holistic evaluation of large language models for medical tasks with MedHELM</span><span class="td">Mar 2026</span><span class="tv">Stanford Computational Medicine Research Colloquium</span><span class="tl"><a href="https://www.youtube.com/watch?v=EH3SNJo1I1o">Video</a></span></li>
+        <li><span class="tt">Responsible AI in healthcare</span><span class="td">Feb 2026</span><span class="tv">Hippocratic AI</span></li>
+        <li><span class="tt">Evaluating healthcare AI for real-world use</span><span class="td">2026</span><span class="tv">UC Berkeley and UCSF joint seminar</span></li>
+        <li><span class="tt">Evaluating LLMs for reasoning and real-world use in medicine</span><span class="td">Jan 2026</span><span class="tv">BrainX</span></li>
+        <li><span class="tt">The optimization paradox in clinical AI multi-agent systems</span><span class="td">Aug 2025</span><span class="tv">Oral, KDD 2025 Workshop on Evaluation and Trustworthiness of Agentic and Generative AI, Toronto</span><span class="tl"><a href="https://kdd-eval-workshop.github.io/genai-evaluation-kdd2025/">Workshop</a></span></li>
+        <li><span class="tt">Evaluating healthcare LLMs: from benchmarks to real-world advances</span><span class="td">Jun 2025</span><span class="tv">AHLI CHIL Doctoral Symposium, Berkeley</span></li>
+        <li><span class="tt">Difficult methodological challenges in evaluating AI in health</span><span class="td">2025</span><span class="tv">Google Health, Mountain View</span></li>
+        <li><span class="tt">Invited talk</span><span class="td">2025</span><span class="tv">Abridge</span></li>
+        <li><span class="tt">Evaluating large language models with frameworks and tools for healthcare</span><span class="td">Jan 2025</span><span class="tv">Panelist, BrainX Community Live</span><span class="tl"><a href="https://youtu.be/qXC4SM4NtGk">Video</a></span></li>
+        <li><span class="tt">QUEST-AI: question generation, verification and refinement for USMLE-style exams</span><span class="td">Jan 2025</span><span class="tv">Oral, Pacific Symposium on Biocomputing, Hawai&lsquo;i</span></li>
+        <li><span class="tt">LLMs for operational efficiency and enhancing clinical support systems</span><span class="td">Dec 2024</span><span class="tv">AI + Health Conference, Stanford</span></li>
+        <li><span class="tt">Testing and evaluation of health care applications of large language models</span><span class="td">2024</span><span class="tv">Healthy ML Group, MIT</span></li>
+        <li><span class="tt">Graduation address</span><span class="td">May 2023</span><span class="tv">Class speaker, School of Natural Sciences and Mathematics, UT Dallas</span><span class="tl"><a href="https://www.youtube.com/live/2s0JacWw4ug?t=1070">Video</a></span></li>
       </ul>
-      </div>
-    </div>
-
-    <h2 class="section-heading">Tutorials &amp; Roundtables</h2>
-    <ul>
-      <li>Tutorial presenter, MEDS tutorial, KDD 2025</li>
-      <li>Research roundtable contributor, CHIL 2025 (<a href="https://arxiv.org/abs/2510.15217" target="_blank">report</a>)</li>
-    </ul>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6 text-center text-md-start">
-          <p>&copy; 2026 Suhana Bedi. All rights reserved.</p>
-        </div>
-        <div class="col-md-6 text-center text-md-end">
-          <div class="social-icons">
-            <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ" target="_blank" title="Google Scholar"><i class="fab fa-google-scholar"></i></a>
-            <a href="https://github.com/suhana13" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/suhana-bedi-486a551b5" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://x.com/BediSuhana42170" target="_blank" title="X"><i class="fab fa-x-twitter"></i></a>
-            <a href="mailto:suhana@stanford.edu" title="Email"><i class="fas fa-envelope"></i></a>
-          </div>
-        </div>
-      </div>
+  <section class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Get in touch</h2>
+      <p>I'm looking for research roles in medical AI safety and evaluation, starting in 2027.
+      I'm also happy to talk about collaborations, talks or reviewing.</p>
+      <a class="mail" href="mailto:suhana@stanford.edu">suhana@stanford.edu</a>
+      <ul class="elsewhere">
+        <li><a href="/assets/cv/cv.pdf">CV (PDF)</a></li>
+        <li><a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/suhana-bedi-486a551b5">LinkedIn</a></li>
+        <li><a href="https://github.com/suhana13">GitHub</a></li>
+        <li><a href="https://x.com/BediSuhana42170">X</a></li>
+        <li><a href="https://orcid.org/0000-0002-4502-4191">ORCID</a></li>
+      </ul>
     </div>
+  </section>
+  <footer class="site-footer">
+    <div class="wrap">&copy; 2026 Suhana Bedi</div>
   </footer>
-
-  <!-- Bootstrap JS -->
-  <script
-    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
-    crossorigin="anonymous"
-  ></script>
 </body>
 </html>
