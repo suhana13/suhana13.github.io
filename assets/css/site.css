@@ -622,3 +622,17 @@ body.home .site-header .wrap, body.home .site-footer .wrap { max-width: 58rem; }
 .entry .thumb2.fig { font-size: 1em; }
 @media (max-width: 760px) { .entry { grid-template-columns: minmax(0, 1fr); } }
 .entry .thumb2.fig { margin: 0; }
+
+/* v12: experience and education with logos */
+.xp { list-style:none; margin:0.4rem 0 0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.1rem 2rem; }
+.xp li { display:grid; grid-template-columns:44px minmax(0,1fr); gap:0.9rem; align-items:start; }
+.xp img, .xp .logo-blank { width:44px; height:44px; object-fit:contain; border-radius:6px; }
+.xp .logo-blank { display:block; border:1px solid var(--rule); background:#f4f4f4; }
+.xp b { display:block; font-weight:600; color:var(--ink); }
+.xp b a { color:inherit; }
+.xp span { display:block; color:var(--grey); line-height:1.4; }
+.xp i { display:block; font-style:normal; color:var(--grey); font-size:0.9rem; margin-top:0.1rem; }
+.block .h2-sub { margin-top:2rem; }
+@media (max-width:640px) { .xp { grid-template-columns:1fr; } }
+.xp img.pad { transform:scale(1.4); }
+.xp .logo-blank { display:flex; align-items:center; justify-content:center; color:var(--cardinal); background:#f7f5f0; }

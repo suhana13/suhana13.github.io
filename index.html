@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <script>document.documentElement.classList.remove("no-js");</script>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Suhana Bedi | From what AI knows to what it can do</title>
+  <title>Suhana Bedi | Healthcare AI, Stanford</title>
   <meta name="description" content="Suhana Bedi, Stanford PhD candidate: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), AI research at Google and Microsoft, and healthcare AI product and venture experience." />
   <link rel="canonical" href="https://suhana13.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://suhana13.github.io/" />
-  <meta property="og:title" content="Suhana Bedi | From what AI knows to what it can do" />
+  <meta property="og:title" content="Suhana Bedi | Healthcare AI, Stanford" />
   <meta property="og:description" content="Suhana Bedi, Stanford PhD candidate: co-lead of MedHELM (Nature Medicine) and HealthAdminBench (used in Anthropic's Claude system card), AI research at Google and Microsoft, and healthcare AI product and venture experience." />
   <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
   <meta name="twitter:card" content="summary" />
@@ -27,6 +27,7 @@
       <nav class="site-nav" aria-label="Main">
         <a href="/research/">Research</a>
         <a href="/building/">Building</a>
+        <a href="/#experience">Experience</a>
         <a href="/talks/">Talks &amp; writing</a>
         <a href="/assets/cv/cv.pdf">CV</a>
         <a href="#contact">Contact</a>
@@ -40,7 +41,6 @@
       <div>
         <h1>Suhana Bedi</h1>
         <p class="role">PhD candidate, Stanford University</p>
-        <p class="tag">From what AI knows to what it can do.</p>
         <p>I'm interested in how AI can fundamentally change the way healthcare is delivered. My work spans the science of
         building reliable AI systems, the engineering of products people use, and the business of bringing new technologies to market.</p>
         <p>At Stanford, I co-led <a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a> and
@@ -60,7 +60,6 @@
 
     <section class="block" id="research">
       <h2>Research</h2>
-      <p class="question">Why don&rsquo;t better AI models necessarily make better AI systems?</p>
       <div class="prose">
         <p>An AI model can answer difficult medical questions yet fail to complete a routine insurance authorization. It can
         generate a convincing diagnosis for the wrong reasons. It can perform well in isolation but fail when integrated into a larger system.</p>
@@ -72,7 +71,6 @@
             <figure class="thumb2 fig"><img src="/images/research/hab-task.png" alt="HealthAdminBench task and subtask success rates by agent" loading="lazy" /><img src="/images/research/hab-subtask.png" alt="HealthAdminBench task and subtask success rates by agent" loading="lazy" /><figcaption>Task vs. subtask success, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench</a></h3>
-              <p class="subtitle">Getting the steps right is not the same as getting the job done.</p>
               <p class="one">We built realistic healthcare software environments and 135 expert-defined tasks to evaluate whether AI agents can execute complex administrative workflows. Even the strongest agent in our study completed only <strong>36.3%</strong> of tasks end to end.</p>
               <p class="meta">Co-first author. NeurIPS 2026 GenAI4Health oral.</p>
               <p class="impact"><b>Impact:</b> Used by Anthropic to evaluate Claude Fable 5 and Mythos 5 (<a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">system card</a>).</p>
@@ -83,7 +81,6 @@
             <figure class="thumb2 fig"><img src="/images/research/medhelm-heatmap.png" alt="Heatmap of mean MedHELM scores for nine models across five clinical task categories" loading="lazy" /><figcaption>Mean scores by model and task category, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a></h3>
-              <p class="subtitle">Knowing medicine is not the same as practicing it.</p>
               <p class="one">I co-led an 83-author collaboration across Stanford and Microsoft, working with 29 clinicians to define 121 clinical tasks and develop a framework for evaluating AI on real healthcare work. Our findings reveal substantial differences in model capabilities that medical licensing exams fail to capture.</p>
               <p class="meta">Co-first author and project co-lead. <em>Nature Medicine</em>, 2026.</p>
               <p class="impact"><b>Impact:</b> Informs model selection at El Camino Health and is integrated into <a href="https://github.com/microsoft/healthcare-ai-model-evaluator">Microsoft&rsquo;s open-source healthcare AI evaluator</a>.</p>
@@ -94,7 +91,6 @@
             <figure class="thumb2 fig"><img src="/images/research/amie-video.jpg" alt="Illustration of AMIE guiding a patient through a physical exam over a video call" loading="lazy" /><figcaption>From the AMIE video consultation paper.</figcaption></figure>
             <div>
               <h3><a href="https://openreview.net/forum?id=QwOFf0Lv3U">ClinicalSense</a></h3>
-              <p class="subtitle">Can AI see what a physician sees?</p>
               <p class="one">At Google Research, I developed an automated framework to evaluate whether multimodal AI systems recognize clinically meaningful audiovisual cues in telehealth consultations.</p>
               <p class="meta">First author. Google Research, AMIE. ML4H 2026.</p>
               <p class="links"><a href="https://openreview.net/forum?id=QwOFf0Lv3U">Paper</a> <a href="https://arxiv.org/abs/2608.09861">AMIE</a></p>
@@ -104,7 +100,6 @@
             <figure class="thumb2 fig"><img src="/images/research/care-summary.png" alt="CARE-verified medical summary with a flagged hallucination and a surfaced omission" loading="lazy" /><figcaption>A CARE-verified summary, from the paper.</figcaption></figure>
             <div>
               <h3><a href="https://arxiv.org/abs/2606.08969">CARE</a></h3>
-              <p class="subtitle">When AI makes mistakes, can we make those mistakes easier to catch?</p>
               <p class="one">CARE uses conformal risk control to direct clinicians&rsquo; attention toward potential errors in AI-generated medical summaries. In a clinician study, it increased the proportion of omissions caught from 50% to <strong>79%</strong> without increasing review time.</p>
               <p class="meta">ML4H 2026.</p>
               <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
@@ -129,23 +124,40 @@
 
     <section class="block" id="building">
       <h2>Building</h2>
-      <p class="sub">Research tells me what AI can do. Building tells me what it takes for people to use it.</p>
       <ul class="entries2">
         <li class="entry text-only"><div>
-          <h3><a href="/building/">From idea to product</a></h3>
-          <p class="meta">Product and AI lead, healthcare AI startup</p>
+          <h3><a href="/building/">Product and AI lead, healthcare AI startup</a></h3>
           <p>I led the development and launch of three AI products for older adults, caregivers and enterprise customers, reaching over 130 users.</p>
           <p>My work spanned customer discovery, product strategy, AI engineering, user experience, enterprise positioning and deployment infrastructure.</p>
           <p class="links"><a href="/building/">View case study</a></p>
         </div></li>
         <li class="entry text-only"><div>
-          <h3><a href="/building/">From technology to business</a></h3>
-          <p class="meta">Venture fellow, Treehub AI Health Fund</p>
+          <h3><a href="/building/">Venture fellow, Treehub AI Health Fund</a></h3>
           <p>I work with early-stage founders to understand what separates promising technologies from scalable healthcare businesses.</p>
           <p>I co-led a product-market-fit residency for 20 startups, conducted over 100 founder interviews, led technical due diligence
           and supported the development of a $10M inaugural fund.</p>
           <p class="links"><a href="/building/">More on my venture work</a></p>
         </div></li>
+      </ul>
+    </section>
+
+    <hr class="rule" />
+
+    <section class="block" id="experience">
+      <h2>Experience</h2>
+      <ul class="xp">
+        <li><img src="/images/logos/treehub.png" alt="" width="44" height="44" loading="lazy" /><div><b>Treehub, AI Health Fund</b><span>Venture Fellow, AI and Healthcare</span><i>2026&ndash;present</i></div></li>
+        <li><img src="/images/logos/google.png" class="pad" alt="" width="44" height="44" loading="lazy" /><div><b>Google Research</b><span>Research Intern, Health AI (AMIE)</span><i>Summer 2026</i></div></li>
+        <li><span class="logo-blank" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span><div><b>Healthcare AI startup</b><span>Product and AI Lead</span><i>2026</i></div></li>
+        <li><img src="/images/logos/microsoft.png" alt="" width="44" height="44" loading="lazy" /><div><b>Microsoft Research</b><span>Research Intern, Health Futures</span><i>Summer 2025</i></div></li>
+        <li><img src="/images/logos/google.png" class="pad" alt="" width="44" height="44" loading="lazy" /><div><b>Google</b><span>Student Researcher, Data Commons</span><i>2022&ndash;2023</i></div></li>
+        <li><img src="/images/logos/isb.png" alt="" width="44" height="44" loading="lazy" /><div><b>Institute for Systems Biology</b><span>Research Intern</span><i>2021</i></div></li>
+      </ul>
+
+      <h2 class="h2-sub">Education</h2>
+      <ul class="xp">
+        <li><img src="/images/logos/stanford.png" alt="" width="44" height="44" loading="lazy" /><div><b>Stanford University</b><span>PhD, Biomedical Data Science. Advised by Nigam Shah and Sanmi Koyejo.</span><i>2023&ndash;2027 (expected)</i></div></li>
+        <li><img src="/images/logos/utdallas.png" class="pad" alt="" width="44" height="44" loading="lazy" /><div><b>University of Texas at Dallas</b><span>BS, Data Science. Summa cum laude.</span><i>2019&ndash;2023</i></div></li>
       </ul>
     </section>
 
