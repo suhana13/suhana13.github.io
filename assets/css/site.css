@@ -232,3 +232,14 @@ p { margin: 0 0 1em; }
   .proof ul { grid-template-columns: minmax(0, 1fr); }
 }
 .feature figure { max-width: 56rem; }
+
+/* ---------- Product, ventures and leadership ---------- */
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
+.skills-grid > div { border-top: 3px solid var(--cardinal); padding-top: 1rem; }
+.skills-grid h3 { font-size: 1.35rem; margin-bottom: 0.2rem; }
+.skills-grid .who { color: var(--muted); font-size: 0.98rem; margin-bottom: 0.75rem; }
+.skills-grid ul { margin: 0; padding-left: 1.1rem; }
+.skills-grid li { margin-bottom: 0.55rem; font-size: 1.02rem; line-height: 1.5; }
+.stack { margin-top: 2rem; color: var(--grey); max-width: 52em; }
+.stack strong { color: var(--ink); }
+@media (max-width: 900px) { .skills-grid { grid-template-columns: minmax(0, 1fr); } }
