@@ -25,9 +25,10 @@
       <a class="site-name" href="/">Suhana Bedi</a>
       <nav class="site-nav" aria-label="Main">
         <a href="/research/" aria-current="page">Research</a>
-        <a href="/talks/">Talks</a>
+        <a href="/building/">Building</a>
+        <a href="/talks/">Talks &amp; writing</a>
         <a href="/assets/cv/cv.pdf">CV</a>
-        <a href="mailto:suhana@stanford.edu">Email</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -48,8 +49,8 @@
             <h3><a href="https://www.nature.com/articles/s41591-025-04151-2">Holistic evaluation of large language models for medical tasks with MedHELM</a></h3>
             <p class="authors"><strong>Suhana Bedi</strong>*, Hejie Cui*, Miguel Fuentes*, Alyssa Unell*, Michael Wornow, et al., Eric Horvitz, Percy Liang, Michael A. Pfeffer, Nigam H. Shah</p>
             <p class="venue"><em>Nature Medicine</em>, 2026</p>
-            <p class="sum">121 real clinical tasks across 5 categories, built with 29 physicians, scored by an LLM jury validated against clinicians.</p>
-            <p class="adopted"><strong>In use:</strong> El Camino Health model selection, Microsoft&rsquo;s open-source evaluator, Pacific AI community project.</p>
+            <p class="sum">A 121-task clinical taxonomy built with 29 clinicians, 35 benchmarks, and an LLM jury validated against clinician ratings.</p>
+            <p class="adopted"><strong>Impact:</strong> informs model selection at El Camino Health, integrated into <a href='https://github.com/microsoft/healthcare-ai-model-evaluator'>Microsoft&rsquo;s open-source healthcare AI evaluator</a>, now an independent community project.</p>
             <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://github.com/stanford-crfm/helm">Code</a> <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Stanford HAI</a></p>
           </div>
         </li>
@@ -58,7 +59,7 @@
           <div>
             <h3><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Testing and evaluation of health care applications of large language models: a systematic review</a></h3>
             <p class="authors"><strong>Suhana Bedi</strong>*, Yutong Liu*, Lucy Orr-Ewing*, Dev Dash, Sanmi Koyejo, et al., Michael A. Pfeffer, Nigam H. Shah</p>
-            <p class="venue"><em>JAMA</em>, 2025. <span class="note">Research of the Year</span>. <span class="note">Editor&rsquo;s Choice</span></p>
+            <p class="venue"><em>JAMA</em>, 2025. <span class="note"><a href='https://jamanetwork.com/journals/jama/fullarticle/2842894'>JAMA Research of the Year</a></span></p>
             <p class="sum">519 studies reviewed: only 5% evaluated LLMs on real patient data, and few measured fairness, bias or calibration. About 950 citations.</p>
             <p class="links"><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Paper</a></p>
           </div>
@@ -115,8 +116,8 @@
             <h3><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench: evaluating computer-use agents on healthcare administration tasks</a></h3>
             <p class="authors"><strong>Suhana Bedi</strong>*, Ryan Welch*, Ethan Steinberg*, Michael Wornow, et al., Michael A. Pfeffer, Sanmi Koyejo, Nigam H. Shah</p>
             <p class="venue">NeurIPS 2026 GenAI4Health Workshop; ICLR 2026 AIWILD Workshop. <span class="note">Oral</span></p>
-            <p class="sum">Simulated EHR, payer-portal and fax environments with 135 expert-defined tasks. The best frontier agent completes about a third end to end.</p>
-            <p class="adopted"><strong>In use:</strong> Anthropic used HealthAdminBench to evaluate Claude Fable 5 and Mythos 5.</p>
+            <p class="sum">Simulated EHR, payer-portal and fax environments with 135 expert-defined tasks and 1,698 graded checkpoints. The best agent in our study completed 36.3% of tasks end to end.</p>
+            <p class="adopted"><strong>Impact:</strong> results reported in Anthropic&rsquo;s <a href='https://www.anthropic.com/claude-fable-5-mythos-5-system-card'>Claude Fable 5 and Mythos 5 system card</a>.</p>
             <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
           </div>
         </li>
@@ -172,8 +173,8 @@
             <h3><a href="https://arxiv.org/abs/2606.08969">CARE: a conformal safety layer for medical summarization</a></h3>
             <p class="authors"><strong>Suhana Bedi</strong>, Bridget Lin, Anson Y. Zhou, Chloe O. Stanwyck, Jenelle A. Jindal, Sanmi Koyejo, David Stutz, Nigam H. Shah</p>
             <p class="venue">ML4H 2026 Proceedings; NeurIPS 2026 GenAI4Health Workshop</p>
-            <p class="sum">Flags unsupported content in AI-generated summaries for clinician review, with statistical guarantees on misses.</p>
-            <p class="adopted"><strong>Result:</strong> up to 5&times; fewer review flags at preset safety thresholds.</p>
+            <p class="sum">A risk-control layer that flags likely hallucinations and omissions in AI-written medical summaries for review, with formal guarantees and no retraining.</p>
+            <p class="adopted"><strong>Result:</strong> in a clinician study, review caught 79% of omissions instead of 50%, with no added review time.</p>
             <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
           </div>
         </li>
@@ -263,7 +264,7 @@
     <p style="margin:2rem 0 3rem">Other preprints and earlier work are listed on <a href="https://scholar.google.com/citations?user=jiu9TasAAAAJ">Google Scholar</a>.</p>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="contact">
     <div class="wrap">
       <div>
         <h2>Contact</h2>

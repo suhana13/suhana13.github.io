@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Suhana Bedi | Medical AI Safety & Evaluation, Stanford</title>
-  <meta name="description" content="Suhana Bedi is a Stanford PhD candidate working on medical AI safety and evaluation: MedHELM (Nature Medicine), HealthAdminBench, CARE, and the JAMA Research of the Year review of healthcare LLM evaluation." />
+  <title>Suhana Bedi | Building AI that works in real-world healthcare</title>
+  <meta name="description" content="Suhana Bedi is a Stanford PhD candidate building AI that works in real-world healthcare: MedHELM (Nature Medicine), HealthAdminBench (used in Anthropic's Claude system card), Google Research, and startup product leadership." />
   <link rel="canonical" href="https://suhana13.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://suhana13.github.io/" />
-  <meta property="og:title" content="Suhana Bedi | Medical AI Safety & Evaluation, Stanford" />
-  <meta property="og:description" content="Suhana Bedi is a Stanford PhD candidate working on medical AI safety and evaluation: MedHELM (Nature Medicine), HealthAdminBench, CARE, and the JAMA Research of the Year review of healthcare LLM evaluation." />
+  <meta property="og:title" content="Suhana Bedi | Building AI that works in real-world healthcare" />
+  <meta property="og:description" content="Suhana Bedi is a Stanford PhD candidate building AI that works in real-world healthcare: MedHELM (Nature Medicine), HealthAdminBench (used in Anthropic's Claude system card), Google Research, and startup product leadership." />
   <meta property="og:image" content="https://suhana13.github.io/images/headshot.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@BediSuhana42170" />
@@ -25,9 +25,10 @@
       <a class="site-name" href="/">Suhana Bedi</a>
       <nav class="site-nav" aria-label="Main">
         <a href="/research/">Research</a>
-        <a href="/talks/">Talks</a>
+        <a href="/building/">Building</a>
+        <a href="/talks/">Talks &amp; writing</a>
         <a href="/assets/cv/cv.pdf">CV</a>
-        <a href="mailto:suhana@stanford.edu">Email</a>
+        <a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -38,11 +39,13 @@
         <img src="/images/headshot.jpg" alt="Portrait of Suhana Bedi" width="240" height="240" />
         <div>
           <h1>Suhana Bedi</h1>
-          <p class="role">PhD candidate in Biomedical Data Science, Stanford University</p>
-          <p class="bio">I build and evaluate AI for health care. At Stanford, I create the benchmarks and safeguards that
-          show whether AI is safe to use in medicine; Anthropic, Microsoft and health systems use them to test their models.
-          As a startup product lead, I shipped HIPAA-ready AI to 130+ users.</p>
-          <p class="market">Open to research, product and founding-team roles in health AI, starting in 2027.</p>
+          <p class="role">PhD candidate, Stanford University</p>
+          <p class="tagline">Building AI that works in real-world healthcare.</p>
+          <p class="bio">At Stanford, advised by Nigam Shah and Sanmi Koyejo, I develop evaluation frameworks, foundation models
+          and safety methods for clinical AI. I co-led MedHELM and HealthAdminBench, which inform how frontier AI labs and health
+          systems evaluate models. My research has appeared in <em>Nature Medicine</em>, <em>JAMA</em> and ICLR.</p>
+          <p class="bio">Beyond academia, I've done AI research at Google and Microsoft, led product development at a health AI
+          startup, and worked with early-stage founders as a venture fellow.</p>
           <div class="hero-links">
             <a class="btn btn-white" href="mailto:suhana@stanford.edu">Email me</a>
             <a class="btn btn-ghost" href="/assets/cv/cv.pdf">CV</a>
@@ -53,244 +56,148 @@
       </div>
     </section>
 
-    <section class="proof" aria-label="Highlights">
-      <ul>
-        <li><strong>5 first-author papers in <em>Nature Medicine</em> and <em>JAMA</em> journals</strong>
-          <span>29 publications and 1,900+ citations, including <em>JAMA</em> Research of the Year.</span></li>
-        <li><strong>Benchmarks used by Anthropic and Microsoft</strong>
-          <span>Also used by El Camino Health to choose models for clinicians.</span></li>
-        <li><strong>Shipped AI products to 130+ users</strong>
-          <span>As product and AI lead at a health AI startup, from customer discovery to HIPAA-ready launch.</span></li>
-        <li><strong>Led an 83-author collaboration</strong>
-          <span>MedHELM, across Stanford Health Care, Stanford CRFM and Microsoft, with 29 physicians.</span></li>
-      </ul>
-    </section>
-
-    <section class="section" id="research">
+    <section class="section" id="work">
       <div class="wrap">
-        <h2>Research</h2>
-        <p class="intro">Medical AI is usually judged by how well it does on exam questions. My research asks whether
-        it is safe to use in care, in three parts.</p>
+        <h2>Selected work</h2>
+        <p class="lead-q">AI models can score near-perfectly on medical exams and still fail at the everyday work of health care.</p>
+        <p class="intro">My research studies that gap between capability and real-world usefulness: how models reason, how agents
+        carry out real workflows, and how to build reliable systems around them. I work with clinicians, health systems and
+        industry researchers, and my work has drawn 1,900+ citations.</p>
 
-        <div class="theme" id="failures">
-          <h3>Finding where models and agents fail</h3>
-          <article class="feature">
-            <div class="body">
-              <h4><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench: can AI agents handle the paperwork of health care?</a></h4>
-              <p class="venue">First author. NeurIPS 2026 GenAI4Health Workshop. <span class="note">Oral</span></p>
-              <p>I built realistic simulations of the software that hospital staff use every day: an EHR, two insurance payer portals and a fax system. Agents are given 135 real administrative tasks, such as prior authorizations, appeals and equipment orders, and are graded on every step.</p>
-              <p class="result">The best frontier agent completed only <strong>36%</strong> of tasks end to end. Anthropic used HealthAdminBench to evaluate Claude Fable 5 and Mythos 5.</p>
-              <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
-            </div>
-            <figure>
-              <img src="/images/research/healthadminbench-envs.jpg" alt="The four simulated environments in HealthAdminBench: an EHR, two payer portals and an eFax system." loading="lazy" />
-              <figcaption>The four simulated environments in HealthAdminBench: an EHR, two payer portals and an eFax system.</figcaption>
-            </figure>
+        <article class="project">
+          <div>
+            <p class="kicker">AI agents in healthcare operations</p>
+            <h3><a href="https://arxiv.org/abs/2604.09937">HealthAdminBench</a></h3>
+            <p class="question">Can AI agents handle the paperwork of health care?</p>
+            <p class="role">Co-first author. Stanford, Stanford Health Care and Kinetic Systems, 2026. NeurIPS GenAI4Health oral.</p>
+            <p>We built realistic simulations of an EHR, two insurance portals and a fax system, then tested agents on 135
+            prior-authorization, appeals and equipment-order tasks, graded at 1,698 checkpoints.</p>
+            <p class="finding">Agents that get most steps right still fail the job: the best agent in our study completed
+            <strong>36.3%</strong> of tasks end to end.</p>
+            <p class="impact"><b>Impact:</b> Anthropic reports HealthAdminBench results in the
+            <a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">Claude Fable 5 and Mythos 5 system card</a>.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2604.09937">Paper</a> <a href="https://som-shahlab.github.io/health-admin-bench-website/">Website</a> <a href="https://github.com/som-shahlab/health-admin-bench">Code</a></p>
+          </div>
+          <figure class="project-fig">
+            <img src="/images/research/healthadminbench-envs.jpg" alt="Screenshots of the simulated EHR, two payer portals and eFax system" loading="lazy" />
+            <figcaption>The four simulated environments.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project flip">
+          <figure class="project-fig">
+            <img src="/images/research/medhelm.png" alt="MedHELM pipeline from task taxonomy to benchmarks, evaluation and leaderboard" loading="lazy" />
+            <figcaption>From clinician-defined tasks to a public leaderboard.</figcaption>
+          </figure>
+          <div>
+            <p class="kicker">Evaluating models on clinical work</p>
+            <h3><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM</a></h3>
+            <p class="question">Changing how medical AI is evaluated.</p>
+            <p class="role">Co-first author and project co-lead. <em>Nature Medicine</em>, 2026.</p>
+            <p>I co-led an 83-author collaboration across Stanford Medicine, Stanford CRFM and Microsoft. With 29 clinicians we
+            defined 121 real clinical tasks, built 35 benchmarks, and validated an LLM jury against clinician ratings.</p>
+            <p class="finding">Exam scores don&rsquo;t capture clinical ability: models that ace licensing exams vary widely on
+            real tasks, and do worst on decision support and administration.</p>
+            <p class="impact"><b>Impact:</b> used by El Camino Health to inform model selection, integrated into
+            <a href="https://github.com/microsoft/healthcare-ai-model-evaluator">Microsoft&rsquo;s open-source healthcare AI evaluator</a>, and now an independent community project.</p>
+            <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Stanford HAI story</a></p>
+          </div>
+        </article>
+
+        <div class="pair">
+          <article class="project-sm">
+            <p class="kicker">Multimodal clinical AI</p>
+            <h3><a href="https://arxiv.org/abs/2608.09861">Google Research: AMIE</a></h3>
+            <p class="role">Research intern, Health AI, 2026.</p>
+            <p>Contributed to evaluating AMIE, Google&rsquo;s medical AI, in real-time video consultations: a study of 100
+            clinical scenarios with 30 primary care physicians. As first author of ClinicalSense, I built an automated pipeline
+            that generates benchmarks for the audio and visual cues clinicians rely on.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2608.09861">AMIE paper</a> <a href="https://openreview.net/forum?id=QwOFf0Lv3U">ClinicalSense</a></p>
           </article>
-          <ul class="pubs">
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Fidelity of medical reasoning in large language models</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>, Yixing Jiang, Philip Chung, Sanmi Koyejo, Nigam H. Shah</p>
-            <p class="venue"><em>JAMA Network Open</em>, 2025</p>
-            <p class="sum">Replacing the correct answer with &ldquo;none of the other answers&rdquo; drops six frontier models by 9 to 38 points.</p>
-            <p class="links"><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Paper</a></p>
-          </div>
-        </li>
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://arxiv.org/abs/2506.06574">The optimization paradox in clinical AI multi-agent systems</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>, Iddah Mlauzi, Daniel Shin, Sanmi Koyejo, Nigam H. Shah</p>
-            <p class="venue">KDD 2025 Workshop on Evaluation of Agentic and Generative AI. <span class="note">Oral</span></p>
-            <p class="sum">Improving each part of a clinical multi-agent system can make the whole system worse at diagnosis.</p>
-            <p class="links"><a href="https://arxiv.org/abs/2506.06574">Paper</a></p>
-          </div>
-        </li>
-          </ul>
+          <article class="project-sm">
+            <p class="kicker">Reliable AI with guarantees</p>
+            <h3><a href="https://arxiv.org/abs/2606.08969">CARE</a></h3>
+            <p class="role">ML4H 2026.</p>
+            <p>A safety layer for AI-written medical summaries that flags likely hallucinations and omissions for clinician
+            review, with statistical guarantees on what slips through, and no retraining of the underlying model.</p>
+            <p class="finding">In a clinician study, review caught <strong>79%</strong> of omissions instead of 50%, with no added review time.</p>
+            <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
+          </article>
         </div>
 
-        <div class="theme" id="measure">
-          <h3>Evaluating AI on real clinical work</h3>
-          <article class="feature">
-            <div class="body">
-              <h4><a href="https://www.nature.com/articles/s41591-025-04151-2">MedHELM: evaluating language models on the work clinicians actually do</a></h4>
-              <p class="venue">Co-first author. <em>Nature Medicine</em>, 2026. With Stanford CRFM, Stanford Health Care and Microsoft.</p>
-              <p>Exam scores say little about whether a model can write a discharge summary or answer a patient message. With 29 physicians, we defined 121 real clinical tasks and scored frontier models on them using an LLM jury that we validated against clinician ratings.</p>
-              <p class="result">Used by El Camino Health to choose models and by Microsoft&rsquo;s open-source evaluator. Now maintained as a community project by Pacific AI.</p>
-              <p class="links"><a href="https://www.nature.com/articles/s41591-025-04151-2">Paper</a> <a href="https://crfm.stanford.edu/helm/medhelm/latest/">Leaderboard</a> <a href="https://github.com/stanford-crfm/helm">Code</a> <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Stanford HAI story</a></p>
-            </div>
-            <figure>
-              <img src="/images/research/medhelm.png" alt="How MedHELM works: from a clinician-validated task taxonomy to benchmarks, model evaluation and a public leaderboard." loading="lazy" />
-              <figcaption>How MedHELM works: from a clinician-validated task taxonomy to benchmarks, model evaluation and a public leaderboard.</figcaption>
-            </figure>
-          </article>
-          <ul class="pubs">
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Testing and evaluation of health care applications of large language models: a systematic review</a></h4>
-            <p class="authors"><strong>Suhana Bedi</strong>*, Yutong Liu*, Lucy Orr-Ewing*, et al., Michael A. Pfeffer, Nigam H. Shah</p>
-            <p class="venue"><em>JAMA</em>, 2025. <span class="note">JAMA Research of the Year</span></p>
-            <p class="sum">Of 519 studies, only 5% evaluated LLMs on real patient data. Cited about 950 times.</p>
-            <p class="links"><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Paper</a></p>
-          </div>
-        </li>
+        <div class="also">
+          <h3>The same pattern, across my work</h3>
+          <ul>
+            <li><a href="https://jamanetwork.com/journals/jama/fullarticle/2825147">Systematic review, <em>JAMA</em> 2025</a>
+              <span>The field evaluates the wrong things: only 5% of 519 studies used real patient data.</span></li>
+            <li><a href="https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2837372">Fidelity of medical reasoning, <em>JAMA Network Open</em> 2025</a>
+              <span>Correct answers don&rsquo;t imply correct reasoning: accuracy drops 9&ndash;38 points when the answer becomes &ldquo;none of the above.&rdquo;</span></li>
+            <li><a href="https://arxiv.org/abs/2506.06574">The optimization paradox, KDD 2025 oral</a>
+              <span>Better components can make a worse system: 67.7% diagnostic accuracy for the best-of-breed system vs 77.4% for a better-integrated one.</span></li>
+            <li><a href="https://openreview.net/forum?id=zg3ec1TdAP">Context Clues, ICLR 2025, co-first author</a>
+              <span>Long-context foundation models for health records; our Mamba-based model beat the prior state of the art on 9 of 14 tasks.</span></li>
           </ul>
+          <p class="more"><a href="/research/">All research</a></p>
         </div>
-
-        <div class="theme" id="safeguards">
-          <h3>Building safeguards</h3>
-          <article class="feature">
-            <div class="body">
-              <h4><a href="https://arxiv.org/abs/2606.08969">CARE: a safety layer that tells clinicians which parts of an AI summary to check</a></h4>
-              <p class="venue">ML4H 2026, and NeurIPS 2026 GenAI4Health Workshop.</p>
-              <p>AI-written medical summaries can include statements the record doesn&rsquo;t support. CARE uses conformal prediction to flag those statements for review, with a statistical guarantee on how many unsupported statements slip through.</p>
-              <p class="result">Cuts clinician review flags by up to <strong>5&times;</strong> while meeting preset safety thresholds.</p>
-              <p class="links"><a href="https://arxiv.org/abs/2606.08969">Paper</a></p>
-            </div>
-          </article>
-          <ul class="pubs">
-        <li class="pub no-fig">
-          <div>
-            <h4><a href="https://openreview.net/forum?id=GwwXVqgPqo">VeriFact-Chart: EHR-grounded verification of AI-generated clinical summaries at production scale</a></h4>
-            <p class="authors">Fran&ccedil;ois Grolleau, et al., <strong>Suhana Bedi</strong>, et al., Sneha S. Jain</p>
-            <p class="venue">ML4H 2026 Findings</p>
-            <p class="sum">Checks AI-written clinical summaries against the patient record, at production scale with Stanford Health Care.</p>
-            <p class="links"><a href="https://openreview.net/forum?id=GwwXVqgPqo">Paper</a></p>
-          </div>
-        </li>
-          </ul>
-        </div>
-
-        <p class="more"><a href="/research/">See all 29 publications</a></p>
       </div>
     </section>
 
-    <section class="section" id="product">
+    <section class="section" id="building">
       <div class="wrap">
-        <h2>Product, ventures and leadership</h2>
-        <p class="intro">I like taking research all the way to something people use. Alongside my PhD, I've led product
-        at a startup, advised early-stage health AI companies, and run large cross-functional projects.</p>
-        <div class="skills-grid">
+        <h2>Building beyond research</h2>
+        <p class="intro">I like taking ideas from research to products, and understanding what it takes for them to succeed in the real world.</p>
+        <div class="build-grid">
           <div>
-            <h3>Product</h3>
+            <h3>Product and entrepreneurship</h3>
             <p class="who">Product and AI lead, health AI startup, 2026</p>
-            <ul>
-              <li>Set product strategy from customer discovery with older adults, caregivers and enterprise buyers, and launched three AI products.</li>
-              <li>Shipped conversational and voice AI to 130+ older adults.</li>
-              <li>Worked alongside the CEO on positioning and enterprise sales.</li>
-              <li>Built the full-stack apps and led the AWS migration and HIPAA readiness for enterprise deployment.</li>
-            </ul>
+            <p>Led zero-to-one development of three AI products for older adults, caregivers and enterprise customers: customer
+            discovery, product strategy, conversational and voice AI, full-stack engineering, and the security and HIPAA
+            compliance work needed for enterprise deployment. Our products reached 130+ users.</p>
           </div>
           <div>
-            <h3>Ventures</h3>
+            <h3>Venture and strategy</h3>
             <p class="who">Venture fellow, Treehub (AI Health Fund), 2026&ndash;present</p>
-            <ul>
-              <li>Co-led a product-market-fit residency for 20 health AI and life sciences startups, advising on customer discovery, positioning and go-to-market.</li>
-              <li>Ran 100+ founder screening interviews and led technical due diligence.</li>
-              <li>Supported fundraising for a $10M first fund, from investor materials to the LP pipeline.</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Leadership</h3>
-            <p class="who">Stanford, Google Research and Microsoft Research</p>
-            <ul>
-              <li>Co-led MedHELM, an 83-author collaboration across Stanford Health Care, Stanford CRFM and Microsoft, with 29 physicians defining the tasks.</li>
-              <li>Handed MedHELM off to Pacific AI to run as a community project.</li>
-              <li>At Google Research, worked across research, engineering and clinical teams to set evaluation priorities for AMIE.</li>
-              <li>Mentored 70+ students as a teaching assistant for Data Science in Medicine.</li>
-            </ul>
+            <p>I work with early-stage health AI and life sciences founders on product-market fit, technical differentiation and
+            go-to-market. I co-led a residency for 20 startups, ran 100+ founder screening interviews, led technical due diligence
+            and supported fund development.</p>
           </div>
         </div>
-        <p class="stack"><strong>Tools I build with:</strong> Python, PyTorch, SQL, AWS, LangGraph, OpenAI Agents SDK, MCP and tool calling, voice AI, and agent evaluation.</p>
+        <p class="more"><a href="/building/">More on what I've built</a></p>
       </div>
     </section>
 
-    <section class="section" id="press">
+    <section class="section" id="recognition">
       <div class="wrap">
-        <h2>In the news</h2>
-        <div class="praise">
-          <blockquote>
-            <p>It&rsquo;s not enough for language models to ace medical licensing exams.</p>
-            <cite>Eric Horvitz, Chief Scientific Officer at Microsoft, sharing MedHELM</cite>
-          </blockquote>
-          <ul class="press">
-            <li><span class="outlet">Stanford HAI, Oct 2026</span>
-              <a href="https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do">Measuring what medical AI can actually do</a></li>
-            <li><span class="outlet">Stanford Medicine, Jan 2026</span>
-              <a href="https://medicine.stanford.edu/news/stories/2026/01/clinical-ai-has-boomed.html">Clinical AI has boomed. A new Stanford-Harvard report shows what holds up in practice</a></li>
-            <li><span class="outlet">Stanford HAI, Feb 2025</span>
-              <a href="https://hai.stanford.edu/news/holistic-evaluation-of-large-language-models-for-medical-applications">Holistic evaluation of large language models for medical applications</a></li>
-            <li><span class="outlet">News-Medical, Oct 2024</span>
-              <a href="https://www.news-medical.net/news/20241018/Study-finds-health-care-evaluations-of-large-language-models-lacking-in-real-patient-data-and-bias-assessment.aspx">Health care evaluations of large language models lack real patient data</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="talk">
-      <div class="wrap">
-        <h2>Talks</h2>
-        <div class="talk-feature">
-          <div class="video">
-            <iframe src="https://www.youtube-nocookie.com/embed/EH3SNJo1I1o" title="MedHELM talk at the Stanford Computational Medicine Research Colloquium" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
-          </div>
-          <div>
-            <h3>Holistic evaluation of LLMs for medical tasks</h3>
-            <p>Stanford Computational Medicine Research Colloquium, March 2026.</p>
-            <p>Recent invited talks include a keynote at Building Commons for Clinical LLMs in Paris, a spotlight at SAIL,
-            and talks at Google Health, Hippocratic AI, Abridge, MIT and UC Berkeley&ndash;UCSF.</p>
-            <p class="links"><a href="/talks/">All talks</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="news">
-      <div class="wrap">
-        <h2>News</h2>
-        <ul class="news">
-          <li><time>Fall 2026</time><span>HealthAdminBench accepted as an oral at the NeurIPS GenAI4Health Workshop.</span></li>
-          <li><time>Fall 2026</time><span>CARE and ClinicalSense accepted at ML4H 2026.</span></li>
-          <li><time>Oct 2026</time><span>Gave a keynote in Paris at Building Commons for Clinical LLMs.</span></li>
-          <li><time>Jun 2026</time><span>Started a research internship with the Health AI (AMIE) team at Google Research.</span></li>
-          <li><time>Jan 2026</time><span>MedHELM published in <em>Nature Medicine</em>.</span></li>
+        <h2>Recognition and talks</h2>
+        <ul class="recog">
+          <li><span class="t"><a href="https://jamanetwork.com/journals/jama/fullarticle/2842894"><em>JAMA</em> Research of the Year</a></span>
+            <span class="s">Our systematic review was one of nine studies chosen for JAMA&rsquo;s inaugural roundup.</span></li>
+          <li><span class="t"><a href="https://www.anthropic.com/claude-fable-5-mythos-5-system-card">Anthropic Claude system card</a></span>
+            <span class="s">HealthAdminBench results reported for Claude Fable 5 and Mythos 5.</span></li>
+          <li><span class="t">Keynote, Paris, 2026</span>
+            <span class="s">Building Commons for Clinical LLMs, hosted by France&rsquo;s Health Data Hub.</span></li>
+          <li><span class="t"><a href="https://hai.stanford.edu/news/measuring-what-medical-ai-can-actually-do">Stanford HAI</a></span>
+            <span class="s">Coverage of MedHELM in 2025 and 2026.</span></li>
+          <li><span class="t">Invited talks</span>
+            <span class="s">Google Health, Abridge, Hippocratic AI, MIT, UC Berkeley&ndash;UCSF and a SAIL spotlight. <a href="/talks/">All talks</a></span></li>
+          <li><span class="t">William R. Hewlett Fellow</span>
+            <span class="s">Stanford University, 2023&ndash;2027.</span></li>
         </ul>
       </div>
     </section>
 
-    <section class="section" id="background">
+    <section class="next" id="next">
       <div class="wrap">
-        <div class="cols">
-          <div>
-            <h3>Experience</h3>
-            <ul class="entries">
-              <li><span class="t">Google Research</span>, Health AI (AMIE) <span class="d">2026</span>
-                <span class="s">Research intern. Built ClinicalSense, an automated benchmark for clinical cues in telehealth video.</span></li>
-              <li><span class="t">Microsoft Research</span>, Health Futures <span class="d">2025</span>
-                <span class="s">Research intern. Pretrained a multimodal oncology foundation model on 2.3M patient records.</span></li>
-              <li><span class="t">Stanford University</span>, Shah Lab and STAIR Lab <span class="d">2023&ndash;</span>
-                <span class="s">PhD researcher. Evaluation and safe deployment of clinical AI with Stanford Health Care.</span></li>
-              <li><span class="t">Google</span>, Data Commons <span class="d">2022&ndash;23</span>
-                <span class="s">Student researcher. Built a biomedical knowledge graph from 25+ health datasets.</span></li>
-            </ul>
-          </div>
-          <div>
-            <h3>Honors</h3>
-            <ul class="entries">
-              <li><span class="t"><em>JAMA</em> Research of the Year</span> <span class="d">2025</span></li>
-              <li><span class="t"><em>JAMA</em> Editor&rsquo;s Choice</span> <span class="d">2024</span></li>
-              <li><span class="t">Oral presentations</span> at NeurIPS GenAI4Health, KDD and PSB <span class="d">2025&ndash;26</span></li>
-              <li><span class="t">William R. Hewlett Fellowship</span>, Stanford <span class="d">2023&ndash;27</span></li>
-              <li><span class="t">Commencement speaker</span>, UT Dallas <span class="d">2023</span></li>
-              <li><span class="t">B.S. Data Science</span>, summa cum laude, UT Dallas <span class="d">2023</span></li>
-            </ul>
-          </div>
-        </div>
+        <h2>What&rsquo;s next</h2>
+        <p>I'm most excited about AI agents, new models of care delivery, and bringing frontier AI into complex health
+        organizations. As I finish my PhD in 2027, I want to work with ambitious teams building the next generation of
+        health AI products and companies.</p>
+        <p><a class="mail" href="mailto:suhana@stanford.edu">suhana@stanford.edu</a></p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="contact">
     <div class="wrap">
       <div>
         <h2>Contact</h2>

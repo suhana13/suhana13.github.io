@@ -243,3 +243,85 @@ p { margin: 0 0 1em; }
 .stack { margin-top: 2rem; color: var(--grey); max-width: 52em; }
 .stack strong { color: var(--ink); }
 @media (max-width: 900px) { .skills-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ================= v6: narrative homepage ================= */
+.hero .tagline {
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  line-height: 1.25;
+  margin: 0.75rem 0 1.1rem;
+  color: var(--white);
+  font-weight: 400;
+}
+.hero .bio + .bio { margin-top: -0.25rem; }
+
+.lead-q {
+  font-family: var(--serif);
+  font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.65rem);
+  line-height: 1.4;
+  max-width: 34em;
+  margin-bottom: 0.75rem;
+}
+
+/* Flagship projects */
+.project { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 4vw, 3rem); padding: 2.25rem 0; border-top: 1px solid var(--rule); align-items: start; }
+.project.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.project.flip .project-fig { order: 2; }
+.project-fig img { width: 100%; border: 1px solid var(--rule); background: var(--white); }
+.project-fig figcaption { font-size: 0.92rem; color: var(--muted); margin-top: 0.4rem; }
+.kicker { color: var(--cardinal); font-weight: 600; font-size: 0.98rem; margin-bottom: 0.3rem; }
+.project h3 { font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem); margin-bottom: 0.2rem; }
+.project h3 a { color: var(--ink); text-decoration: none; }
+.project h3 a:hover { color: var(--cardinal); text-decoration: underline; }
+.project .question { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--grey); margin-bottom: 0.6rem; }
+.project .role { font-size: 0.98rem; color: var(--muted); margin-bottom: 0.8rem; }
+.finding { font-size: 1.08rem; border-left: 3px solid var(--cardinal); padding-left: 0.9rem; margin: 0.9rem 0; }
+.finding strong { color: var(--cardinal); }
+.impact { font-size: 1rem; color: var(--ink); }
+.impact b { font-weight: 600; }
+
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); padding: 2.25rem 0; border-top: 1px solid var(--rule); }
+.pair .project-sm h3 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+.pair .project-sm h3 a { color: var(--ink); text-decoration: none; }
+.pair .project-sm h3 a:hover { color: var(--cardinal); text-decoration: underline; }
+
+.also { border-top: 1px solid var(--rule); padding-top: 1.5rem; margin-top: 0.5rem; }
+.also h3 { font-size: 1.2rem; margin-bottom: 0.75rem; }
+.also ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 2.5rem; }
+.also li { font-size: 1rem; line-height: 1.5; }
+.also li a { font-weight: 600; }
+.also li span { color: var(--grey); display: block; }
+
+/* Building */
+.build-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 4vw, 3rem); }
+.build-grid > div { border-top: 3px solid var(--cardinal); padding-top: 1rem; }
+.build-grid h3 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+.build-grid .who { color: var(--muted); font-size: 0.98rem; margin-bottom: 0.75rem; }
+
+/* Recognition */
+.recog { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+.recog li { padding: 0.8rem 0; border-top: 1px solid var(--rule); }
+.recog .t { font-family: var(--serif); font-weight: 600; font-size: 1.1rem; display: block; }
+.recog .s { color: var(--grey); font-size: 1rem; }
+
+/* What's next */
+.next { background: var(--cardinal); color: var(--white); padding: clamp(2.5rem, 6vw, 4rem) 0; }
+.next h2 { color: var(--white); font-size: clamp(1.7rem, 1.4rem + 1vw, 2.1rem); margin-bottom: 0.75rem; }
+.next p { max-width: 40em; font-size: 1.15rem; }
+.next a.mail { color: var(--white); font-family: var(--serif); font-size: 1.4rem; font-weight: 600; }
+
+/* Case studies (Building page) */
+.case { padding: 2rem 0 2.5rem; border-top: 1px solid var(--rule); }
+.case h2 { font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem); margin-bottom: 0.25rem; }
+.case .who { color: var(--muted); margin-bottom: 1rem; }
+.case .cols3 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.5rem); margin-top: 1.25rem; }
+.case h3 { font-size: 1.15rem; color: var(--cardinal); margin-bottom: 0.4rem; }
+.case p, .case li { max-width: 44em; }
+.case ul { padding-left: 1.1rem; margin: 0; }
+.case li { margin-bottom: 0.45rem; }
+
+@media (max-width: 900px) {
+  .project, .project.flip, .pair, .build-grid, .case .cols3 { grid-template-columns: minmax(0, 1fr); }
+  .project.flip .project-fig { order: 0; }
+  .also ul, .recog { grid-template-columns: minmax(0, 1fr); }
+}
