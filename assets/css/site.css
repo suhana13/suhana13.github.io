@@ -639,3 +639,10 @@ body.home .site-header .wrap, body.home .site-footer .wrap { max-width: 58rem; }
 
 .intro-row { align-items:start; }
 .intro-row > img { margin-top:0.5rem; }
+
+/* v14: collaborators line, bullet lists in text entries */
+.entry .collab { color:var(--grey); font-size:0.95rem; margin-top:0.35rem; }
+.entry ul.did { margin:0.5rem 0 0.6rem 1.1rem; padding:0; }
+.entry ul.did li { margin:0.25rem 0; line-height:1.45; }
+.block p.more { font-weight:400; }
+.block p.more a { font-weight:600; }
