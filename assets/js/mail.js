@@ -16,7 +16,7 @@
       '<div class="mail-pop-opts">' +
         '<a href="https://mail.google.com/mail/?view=cm&fs=1&to=' + enc + '" target="_blank" rel="noopener">Gmail</a>' +
         '<a href="https://outlook.office.com/mail/deeplink/compose?to=' + enc + '" target="_blank" rel="noopener">Outlook</a>' +
-        '<a href="mailto:' + to + '" data-native>Apple Mail or default app</a>' +
+        '<a href="mailto:' + to + '" data-native>Default mail app</a>' +
         '<button type="button" data-copy>Copy address</button>' +
       '</div>' +
       '<button type="button" class="mail-pop-close" data-close aria-label="Close">&times;</button>';
