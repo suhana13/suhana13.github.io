@@ -646,3 +646,14 @@ body.home .site-header .wrap, body.home .site-footer .wrap { max-width: 58rem; }
 .entry ul.did li { margin:0.25rem 0; line-height:1.45; }
 .block p.more { font-weight:400; }
 .block p.more a { font-weight:600; }
+
+/* v15: venture section */
+.venture h3 { font-size:1.25rem; margin:0.2rem 0 0.15rem; }
+.venture .meta { color:var(--grey); margin-bottom:0.8rem; }
+.venture .prose p { max-width:40em; }
+.scale { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem; margin:1.6rem 0 0.5rem; padding:1.1rem 0 0; border-top:1px solid var(--rule); max-width:46rem; }
+.scale div { margin:0; }
+.scale dt { font-family:var(--serif); font-size:1.9rem; line-height:1.1; color:var(--cardinal); font-weight:600; }
+.scale dd { margin:0.3rem 0 0; color:var(--grey); font-size:0.92rem; line-height:1.35; }
+@media (max-width:640px) { .scale { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+#venture { padding-bottom:1.5rem; }
